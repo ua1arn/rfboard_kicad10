@@ -3903,7 +3903,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:RP_YC16"
+			(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11846,7 +11846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 78.74 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -12647,7 +12647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 119.38 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13028,7 +13028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 167.64 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -13318,7 +13318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 118.11 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13779,7 +13779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 59.69 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -14562,7 +14562,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 53.34 215.9 0)
 			(hide yes)
 			(show_name no)

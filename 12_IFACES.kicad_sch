@@ -1679,7 +1679,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC0805"
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1831,7 +1831,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC1812"
+			(property "Footprint" "Resistor_SMD:R_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1983,7 +1983,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC0805"
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3169,7 +3169,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:RP_YC16"
+			(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8912,7 +8912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 138.43 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -9162,7 +9162,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC1812"
+		(property "Footprint" "Resistor_SMD:R_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 			(at 58.42 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9984,7 +9984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 100.33 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -10256,7 +10256,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 323.85 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10617,7 +10617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 31.75 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -10696,7 +10696,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 100.33 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10775,7 +10775,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 138.43 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -11230,7 +11230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 147.32 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11339,7 +11339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 69.85 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11868,7 +11868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 100.33 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -12027,7 +12027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 304.8 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12690,7 +12690,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:RP_YC16"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 147.32 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12892,7 +12892,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 138.43 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -12971,7 +12971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 100.33 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -13240,7 +13240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 62.23 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -13398,7 +13398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 101.6 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13557,7 +13557,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 31.75 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -13875,7 +13875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 100.33 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -14230,7 +14230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 138.43 156.21 0)
 			(hide yes)
 			(show_name no)
