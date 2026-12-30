@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC0805"
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1016,7 +1016,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1034,7 +1034,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1052,7 +1052,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1070,7 +1070,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1088,7 +1088,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1106,7 +1106,7 @@
 				(pin passive line
 					(at 0 -12.7 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1124,7 +1124,7 @@
 				(pin passive line
 					(at 0 -15.24 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1142,7 +1142,7 @@
 				(pin passive line
 					(at 0 -17.78 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1160,7 +1160,7 @@
 				(pin passive line
 					(at 0 -20.32 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1178,7 +1178,7 @@
 				(pin passive line
 					(at 0 -22.86 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1196,7 +1196,7 @@
 				(pin passive line
 					(at 0 -25.4 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1214,7 +1214,7 @@
 				(pin passive line
 					(at 0 -27.94 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1232,7 +1232,7 @@
 				(pin passive line
 					(at 0 -30.48 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1250,7 +1250,7 @@
 				(pin passive line
 					(at 0 -33.02 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1268,7 +1268,7 @@
 				(pin passive line
 					(at 0 -35.56 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1286,7 +1286,7 @@
 				(pin passive line
 					(at 0 -38.1 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1304,7 +1304,7 @@
 				(pin passive line
 					(at 0 -40.64 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1322,7 +1322,7 @@
 				(pin passive line
 					(at 0 -43.18 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1340,7 +1340,7 @@
 				(pin passive line
 					(at 0 -45.72 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1358,7 +1358,7 @@
 				(pin passive line
 					(at 0 -48.26 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1376,7 +1376,7 @@
 				(pin passive line
 					(at 0 -50.8 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1394,7 +1394,7 @@
 				(pin passive line
 					(at 0 -53.34 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1412,7 +1412,7 @@
 				(pin passive line
 					(at 0 -55.88 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1430,7 +1430,7 @@
 				(pin passive line
 					(at 0 -58.42 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1448,7 +1448,7 @@
 				(pin passive line
 					(at 0 -60.96 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1466,7 +1466,7 @@
 				(pin passive line
 					(at 0 -63.5 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1484,7 +1484,7 @@
 				(pin passive line
 					(at 0 -66.04 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1502,7 +1502,7 @@
 				(pin passive line
 					(at 0 -68.58 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1520,7 +1520,7 @@
 				(pin passive line
 					(at 0 -71.12 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1538,7 +1538,7 @@
 				(pin passive line
 					(at 0 -73.66 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1556,7 +1556,7 @@
 				(pin passive line
 					(at 0 -76.2 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1574,7 +1574,7 @@
 				(pin passive line
 					(at 0 -78.74 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1592,7 +1592,7 @@
 				(pin passive line
 					(at 0 -81.28 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1610,7 +1610,7 @@
 				(pin passive line
 					(at 0 -83.82 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1628,7 +1628,7 @@
 				(pin passive line
 					(at 0 -86.36 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1646,7 +1646,7 @@
 				(pin passive line
 					(at 0 -88.9 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1664,7 +1664,7 @@
 				(pin passive line
 					(at 0 -91.44 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1682,7 +1682,7 @@
 				(pin passive line
 					(at 0 -93.98 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1700,7 +1700,7 @@
 				(pin passive line
 					(at 0 -96.52 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1718,7 +1718,7 @@
 				(pin passive line
 					(at 0 -99.06 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1726,44 +1726,6 @@
 						)
 					)
 					(number "40"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "42"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1890,7 +1852,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1908,7 +1870,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1926,7 +1888,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1944,7 +1906,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1962,7 +1924,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2096,7 +2058,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2114,7 +2076,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2293,25 +2255,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
 				(pin passive line
 					(at 12.7 -5.08 180)
 					(length 5.08)
@@ -2323,25 +2266,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "DVDD1_3V3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3096,7 +3020,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3114,7 +3038,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3132,7 +3056,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3150,7 +3074,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3168,7 +3092,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3186,7 +3110,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3204,7 +3128,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3222,7 +3146,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3356,7 +3280,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3374,7 +3298,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3392,7 +3316,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3410,7 +3334,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3428,7 +3352,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3446,7 +3370,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3464,7 +3388,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3482,7 +3406,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -8219,7 +8143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 384.81 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8309,7 +8233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 374.65 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8400,7 +8324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 367.03 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8644,12 +8568,6 @@
 		(pin "40"
 			(uuid "a80e754e-4cec-4465-8e49-f691ad25c368")
 		)
-		(pin "41"
-			(uuid "e5e451f6-8464-4f28-b1fe-06750bc665ac")
-		)
-		(pin "42"
-			(uuid "cfe3e0f9-a1f9-4d80-a2cd-bc2a8455d7f3")
-		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/738ff9b2-f7dc-4851-941f-97db53ac0a08"
@@ -8691,7 +8609,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 327.66 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8770,7 +8688,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9165,9 +9083,6 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "7acde3f9-6eab-4b4b-851d-0ce93b0dc248")
-		)
 		(pin "1"
 			(uuid "4b5c6414-a201-4f46-ab37-a3496cf0dbd5")
 		)
@@ -9176,9 +9091,6 @@
 		)
 		(pin "4"
 			(uuid "c3dbd25d-29f9-4de1-b4c5-bdafbf3d429a")
-		)
-		(pin "5"
-			(uuid "04538f40-7ac1-4c35-8120-8a4bb0d04082")
 		)
 		(instances
 			(project "rfboard"
@@ -9311,7 +9223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 367.03 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -9390,7 +9302,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 120.65 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9673,7 +9585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 327.66 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9932,7 +9844,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 123.19 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10345,14 +10257,8 @@
 		(pin "4"
 			(uuid "6f8db1d2-255a-43b0-ab95-56b5f3722603")
 		)
-		(pin "3"
-			(uuid "ced986c3-fda3-4b43-892b-91770cc6df90")
-		)
 		(pin "1"
 			(uuid "ded5c41b-ced5-47a9-870d-8533c11ac4dd")
-		)
-		(pin "5"
-			(uuid "f8498cf4-d32f-47ee-8863-36d22c7c9b4f")
 		)
 		(pin "2"
 			(uuid "9d43289f-31e9-47cb-8372-9dbcaaf8dbc7")
@@ -10531,12 +10437,6 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "68d7e82f-c9b0-4763-85fc-a1ad0fe3aafe")
-		)
-		(pin "5"
-			(uuid "fd7c0693-27e5-4aae-8e62-8d4c83c146ae")
-		)
 		(pin "1"
 			(uuid "05fd6318-08ec-4d9f-9170-b3cc3d61a70f")
 		)
@@ -10635,12 +10535,6 @@
 		)
 		(pin "1"
 			(uuid "c549e796-650e-4510-bc70-d9d154d44db4")
-		)
-		(pin "3"
-			(uuid "36fee578-32ed-4d47-9fa0-ad099e4960a8")
-		)
-		(pin "5"
-			(uuid "9e6d59a7-aadb-4b6a-957f-2a473dfae45a")
 		)
 		(pin "4"
 			(uuid "b1dcb1ba-b9a3-46e4-8139-a278af6f7f30")
@@ -10775,7 +10669,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 106.68 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11294,7 +11188,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 367.03 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -11483,7 +11377,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 327.66 215.9 0)
 			(hide yes)
 			(show_name no)
