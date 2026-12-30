@@ -1,277 +1,734 @@
 (kicad_sch
-  (version 20250114)
-  (generator "pcad2kicad10")
-  (generator_version "10.0")
-  (uuid "263037f1-dc19-4bc8-b44c-fdd1813696a9")
-  (paper "A3")
-  (lib_symbols)
-  (sheet (at 25.4000 25.4000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "7658b83e-5c07-4fe7-bc52-2b10d21c8cd3")
-    (property "Sheetname" "ATTEN" (at 25.4000 24.1300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "01_ATTEN.kicad_sch" (at 25.4000 62.2300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "2")
-        )
-      )
-    )
-  )
-  (sheet (at 114.3000 25.4000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "d3144b48-c420-4373-89e2-b3a328f6d69a")
-    (property "Sheetname" "BPF_0_3" (at 114.3000 24.1300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "02_BPF_0_3.kicad_sch" (at 114.3000 62.2300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "3")
-        )
-      )
-    )
-  )
-  (sheet (at 203.2000 25.4000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "e4aef33d-04d8-489c-b4e2-d6c57cfd7b24")
-    (property "Sheetname" "BPF_4_7" (at 203.2000 24.1300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "03_BPF_4_7.kicad_sch" (at 203.2000 62.2300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "4")
-        )
-      )
-    )
-  )
-  (sheet (at 292.1000 25.4000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "5018be37-d52e-4770-b73b-6e048cccdb30")
-    (property "Sheetname" "RXADC" (at 292.1000 24.1300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "04_RXADC.kicad_sch" (at 292.1000 62.2300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "5")
-        )
-      )
-    )
-  )
-  (sheet (at 25.4000 76.2000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "3b6bce16-3f45-4286-8e63-3fe3d3ba5e74")
-    (property "Sheetname" "FPGA" (at 25.4000 74.9300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "05_FPGA.kicad_sch" (at 25.4000 113.0300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "6")
-        )
-      )
-    )
-  )
-  (sheet (at 114.3000 76.2000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "d14d97c3-7517-478f-9e83-09afbda4bd57")
-    (property "Sheetname" "TXDAC" (at 114.3000 74.9300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "06_TXDAC.kicad_sch" (at 114.3000 113.0300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "7")
-        )
-      )
-    )
-  )
-  (sheet (at 203.2000 76.2000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "ca2a4384-c97d-4736-a576-47daef728ed4")
-    (property "Sheetname" "TXDRIVER" (at 203.2000 74.9300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "07_TXDRIVER.kicad_sch" (at 203.2000 113.0300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "8")
-        )
-      )
-    )
-  )
-  (sheet (at 292.1000 76.2000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "a5429a39-f19e-4c86-8f0f-de2fb4f8e28c")
-    (property "Sheetname" "CPU_A733" (at 292.1000 74.9300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "08_CPU_A733.kicad_sch" (at 292.1000 113.0300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "9")
-        )
-      )
-    )
-  )
-  (sheet (at 25.4000 127.0000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "1e6a4991-0790-4cc6-8e87-eaa9c9e05082")
-    (property "Sheetname" "AUDIO" (at 25.4000 125.7300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "09_AUDIO.kicad_sch" (at 25.4000 163.8300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "10")
-        )
-      )
-    )
-  )
-  (sheet (at 114.3000 127.0000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "1c9b9487-11ee-41e6-8a46-e2b29cf3ae99")
-    (property "Sheetname" "USB" (at 114.3000 125.7300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "10_USB.kicad_sch" (at 114.3000 163.8300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "11")
-        )
-      )
-    )
-  )
-  (sheet (at 203.2000 127.0000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "a0e5a128-518d-4fe9-a703-16c566ecdafb")
-    (property "Sheetname" "CPUIOEXT" (at 203.2000 125.7300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "11_CPUIOEXT.kicad_sch" (at 203.2000 163.8300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "12")
-        )
-      )
-    )
-  )
-  (sheet (at 292.1000 127.0000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "c50e846d-04e7-4b3e-82b0-a4ac4f63dbf2")
-    (property "Sheetname" "IFACES" (at 292.1000 125.7300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "12_IFACES.kicad_sch" (at 292.1000 163.8300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "13")
-        )
-      )
-    )
-  )
-  (sheet (at 25.4000 177.8000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "02aa6e2c-bb0b-4dc0-949f-20bc66fbcf08")
-    (property "Sheetname" "HDMI_LVDS" (at 25.4000 176.5300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "13_HDMI_LVDS.kicad_sch" (at 25.4000 214.6300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "14")
-        )
-      )
-    )
-  )
-  (sheet (at 114.3000 177.8000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "be85603d-0799-4295-ba41-e721eac94311")
-    (property "Sheetname" "POWER" (at 114.3000 176.5300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "14_POWER.kicad_sch" (at 114.3000 214.6300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "15")
-        )
-      )
-    )
-  )
-  (sheet (at 203.2000 177.8000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "03da68a6-50d1-4c30-b9aa-37a40bee1e52")
-    (property "Sheetname" "CONNECTORS" (at 203.2000 176.5300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "15_CONNECTORS.kicad_sch" (at 203.2000 214.6300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "16")
-        )
-      )
-    )
-  )
-  (sheet (at 292.1000 177.8000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "f89060d8-0d0b-499a-b5aa-60e87878b5dc")
-    (property "Sheetname" "TPANEL" (at 292.1000 176.5300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "16_TPANEL.kicad_sch" (at 292.1000 214.6300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "17")
-        )
-      )
-    )
-  )
-  (sheet (at 25.4000 228.6000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "8876b233-4f75-4c00-86f1-79c00d5588ef")
-    (property "Sheetname" "ETHERNET" (at 25.4000 227.3300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "17_ETHERNET.kicad_sch" (at 25.4000 265.4300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "18")
-        )
-      )
-    )
-  )
-  (sheet (at 114.3000 228.6000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "eeba3970-fe81-426e-9e49-8a29b2f7fb45")
-    (property "Sheetname" "POWERTABLE" (at 114.3000 227.3300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "18_POWERTABLE.kicad_sch" (at 114.3000 265.4300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "19")
-        )
-      )
-    )
-  )
-  (sheet (at 203.2000 228.6000) (size 76.2000 35.5600)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid "5be29479-40c8-4238-ac00-51611b8357ba")
-    (property "Sheetname" "Sheet1" (at 203.2000 227.3300 0) (effects (font (size 1.5 1.5)) (justify left bottom)))
-    (property "Sheetfile" "19_Sheet1.kicad_sch" (at 203.2000 265.4300 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances
-      (project "rfboard"
-        (path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
-          (page "20")
-        )
-      )
-    )
-  )
-  (sheet_instances
-    (path "/" (page "1"))
-  )
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "263037f1-dc19-4bc8-b44c-fdd1813696a9")
+	(paper "A3")
+	(lib_symbols)
+	(sheet
+		(at 25.4 177.8)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02aa6e2c-bb0b-4dc0-949f-20bc66fbcf08")
+		(property "Sheetname" "HDMI_LVDS"
+			(at 25.4 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "13_HDMI_LVDS.kicad_sch"
+			(at 25.4 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 177.8)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "03da68a6-50d1-4c30-b9aa-37a40bee1e52")
+		(property "Sheetname" "CONNECTORS"
+			(at 203.2 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "15_CONNECTORS.kicad_sch"
+			(at 203.2 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 127)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1c9b9487-11ee-41e6-8a46-e2b29cf3ae99")
+		(property "Sheetname" "USB"
+			(at 114.3 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "10_USB.kicad_sch"
+			(at 114.3 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 127)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1e6a4991-0790-4cc6-8e87-eaa9c9e05082")
+		(property "Sheetname" "AUDIO"
+			(at 25.4 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "09_AUDIO.kicad_sch"
+			(at 25.4 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 76.2)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b6bce16-3f45-4286-8e63-3fe3d3ba5e74")
+		(property "Sheetname" "FPGA"
+			(at 25.4 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_FPGA.kicad_sch"
+			(at 25.4 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 292.1 25.4)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5018be37-d52e-4770-b73b-6e048cccdb30")
+		(property "Sheetname" "RXADC"
+			(at 292.1 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_RXADC.kicad_sch"
+			(at 292.1 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 25.4)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7658b83e-5c07-4fe7-bc52-2b10d21c8cd3")
+		(property "Sheetname" "ATTEN"
+			(at 25.4 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_ATTEN.kicad_sch"
+			(at 25.4 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 228.6)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8876b233-4f75-4c00-86f1-79c00d5588ef")
+		(property "Sheetname" "ETHERNET"
+			(at 25.4 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "17_ETHERNET.kicad_sch"
+			(at 25.4 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 127)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a0e5a128-518d-4fe9-a703-16c566ecdafb")
+		(property "Sheetname" "CPUIOEXT"
+			(at 203.2 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "11_CPUIOEXT.kicad_sch"
+			(at 203.2 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 292.1 76.2)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5429a39-f19e-4c86-8f0f-de2fb4f8e28c")
+		(property "Sheetname" "CPU_A733"
+			(at 292.1 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_CPU_A733.kicad_sch"
+			(at 292.1 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 177.8)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "be85603d-0799-4295-ba41-e721eac94311")
+		(property "Sheetname" "POWER"
+			(at 114.3 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "14_POWER.kicad_sch"
+			(at 114.3 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 292.1 127)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c50e846d-04e7-4b3e-82b0-a4ac4f63dbf2")
+		(property "Sheetname" "IFACES"
+			(at 292.1 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "12_IFACES.kicad_sch"
+			(at 292.1 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 76.2)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ca2a4384-c97d-4736-a576-47daef728ed4")
+		(property "Sheetname" "TXDRIVER"
+			(at 203.2 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_TXDRIVER.kicad_sch"
+			(at 203.2 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 76.2)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d14d97c3-7517-478f-9e83-09afbda4bd57")
+		(property "Sheetname" "TXDAC"
+			(at 114.3 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_TXDAC.kicad_sch"
+			(at 114.3 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 25.4)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d3144b48-c420-4373-89e2-b3a328f6d69a")
+		(property "Sheetname" "BPF_0_3"
+			(at 114.3 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_BPF_0_3.kicad_sch"
+			(at 114.3 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 25.4)
+		(size 76.2 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e4aef33d-04d8-489c-b4e2-d6c57cfd7b24")
+		(property "Sheetname" "BPF_4_7"
+			(at 203.2 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_BPF_4_7.kicad_sch"
+			(at 203.2 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "rfboard"
+				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
