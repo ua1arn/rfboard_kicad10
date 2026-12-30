@@ -413,79 +413,79 @@
       {
         "filename": "rfboard.kicad_sch",
         "name": "rfboard",
-        "uuid": "263037f1-dc19-4bc8-b44c-fdd1813696a9"
+        "uuid": "3194498c-92d5-4abf-af04-b0b3564218f5"
       }
     ],
-    "used_designators": "C286-287,C289-290,C292,DD45",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
-      "263037f1-dc19-4bc8-b44c-fdd1813696a9",
+      "3194498c-92d5-4abf-af04-b0b3564218f5",
       "rfboard"
     ],
     [
-      "7658b83e-5c07-4fe7-bc52-2b10d21c8cd3",
+      "183018ac-f660-41de-9bbb-a8e3cd2df34f",
       "ATTEN"
     ],
     [
-      "d3144b48-c420-4373-89e2-b3a328f6d69a",
+      "bd16b37f-d4de-4ee6-8512-4ac203cebf8a",
       "BPF_0_3"
     ],
     [
-      "e4aef33d-04d8-489c-b4e2-d6c57cfd7b24",
+      "dafaf9f1-2f88-4b22-8d50-6df130ff521b",
       "BPF_4_7"
     ],
     [
-      "5018be37-d52e-4770-b73b-6e048cccdb30",
+      "981b09b6-32d3-4d37-8405-b9a5ecd6efa3",
       "RXADC"
     ],
     [
-      "3b6bce16-3f45-4286-8e63-3fe3d3ba5e74",
+      "5937f0b6-df82-41eb-97db-395dc9686182",
       "FPGA"
     ],
     [
-      "d14d97c3-7517-478f-9e83-09afbda4bd57",
+      "b07b1925-7746-4418-9491-1366790fbb84",
       "TXDAC"
     ],
     [
-      "ca2a4384-c97d-4736-a576-47daef728ed4",
+      "800bed63-364d-440d-9828-785d9429caf5",
       "TXDRIVER"
     ],
     [
-      "a5429a39-f19e-4c86-8f0f-de2fb4f8e28c",
+      "006a7bef-e62a-4444-9c12-8f2f019b104f",
       "CPU_A733"
     ],
     [
-      "1e6a4991-0790-4cc6-8e87-eaa9c9e05082",
+      "c3dd40f0-a834-4877-b2f6-0640b7d284eb",
       "AUDIO"
     ],
     [
-      "1c9b9487-11ee-41e6-8a46-e2b29cf3ae99",
+      "63777f66-e3d2-4e51-a1bf-73244e46dbeb",
       "USB"
     ],
     [
-      "a0e5a128-518d-4fe9-a703-16c566ecdafb",
+      "f8d25733-32c3-4423-a38b-b4dd4a53b84b",
       "CPUIOEXT"
     ],
     [
-      "c50e846d-04e7-4b3e-82b0-a4ac4f63dbf2",
+      "57e10aea-cb80-48ee-9366-3f37b460e2dc",
       "IFACES"
     ],
     [
-      "02aa6e2c-bb0b-4dc0-949f-20bc66fbcf08",
+      "54738601-6ec9-409f-8778-996eae22a172",
       "HDMI_LVDS"
     ],
     [
-      "be85603d-0799-4295-ba41-e721eac94311",
+      "ea45aa72-3872-40bf-a5b6-74d222f958c6",
       "POWER"
     ],
     [
-      "03da68a6-50d1-4c30-b9aa-37a40bee1e52",
+      "b164b9f7-a081-4ea8-91c7-ead34bc75a2c",
       "CONNECTORS"
     ],
     [
-      "8876b233-4f75-4c00-86f1-79c00d5588ef",
+      "2babaa3a-6cc0-42e1-bb99-6488ab7bebb4",
       "ETHERNET"
     ]
   ],

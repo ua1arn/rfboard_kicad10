@@ -228,7 +228,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 3.175)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -246,7 +246,7 @@
 				(pin passive line
 					(at 7.62 0 180)
 					(length 3.175)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -831,8 +831,13 @@
 			(embedded_fonts no)
 		)
 		(symbol "rfboard_pcad:GND_1"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1044,7 +1049,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1062,7 +1067,7 @@
 				(pin passive line
 					(at 30.48 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1080,7 +1085,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1098,7 +1103,7 @@
 				(pin passive line
 					(at 30.48 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1116,7 +1121,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1134,7 +1139,7 @@
 				(pin passive line
 					(at 30.48 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1152,7 +1157,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1170,7 +1175,7 @@
 				(pin passive line
 					(at 30.48 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1188,7 +1193,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1206,7 +1211,7 @@
 				(pin passive line
 					(at 30.48 -10.16 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1224,7 +1229,7 @@
 				(pin passive line
 					(at 0 -12.7 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1242,7 +1247,7 @@
 				(pin passive line
 					(at 30.48 -12.7 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1260,7 +1265,7 @@
 				(pin passive line
 					(at 0 -15.24 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1278,7 +1283,7 @@
 				(pin passive line
 					(at 30.48 -15.24 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1296,7 +1301,7 @@
 				(pin passive line
 					(at 0 -17.78 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1314,7 +1319,7 @@
 				(pin passive line
 					(at 30.48 -17.78 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1496,7 +1501,7 @@
 				(pin passive line
 					(at 20.32 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1514,7 +1519,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1522,25 +1527,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1667,7 +1653,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1685,7 +1671,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2536,25 +2522,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
@@ -2674,7 +2641,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2692,7 +2659,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2710,7 +2677,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2728,7 +2695,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2746,7 +2713,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2764,7 +2731,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2782,7 +2749,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2800,7 +2767,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6570,7 +6537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02fd663d-254a-4a1a-92ce-9db36d3370ee")
-		(property "Reference" "C310"
+		(property "Reference" "U310"
 			(at 318.77 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6632,7 +6599,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C310")
+					(reference "U310")
 					(unit 1)
 				)
 			)
@@ -6650,7 +6617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0bf60cbd-e9f5-4af1-9011-f1761074791b")
-		(property "Reference" "R140"
+		(property "Reference" "U140"
 			(at 392.43 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6712,7 +6679,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "R140")
+					(reference "U140")
 					(unit 1)
 				)
 			)
@@ -6729,7 +6696,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "117a9be8-64bc-44ad-bced-daa829229f2c")
-		(property "Reference" "GND19"
+		(property "Reference" "U19"
 			(at 295.91 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,7 +6755,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND19")
+					(reference "U19")
 					(unit 1)
 				)
 			)
@@ -6806,7 +6773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "187b0f54-3620-45c8-9ab1-3e2fb6ba5cf9")
-		(property "Reference" "C313"
+		(property "Reference" "U313"
 			(at 469.9 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6868,7 +6835,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C313")
+					(reference "U313")
 					(unit 1)
 				)
 			)
@@ -6886,7 +6853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20a08457-c31d-4508-88fc-bb877ab0a3ce")
-		(property "Reference" "R138"
+		(property "Reference" "U138"
 			(at 275.59 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6948,7 +6915,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "R138")
+					(reference "U138")
 					(unit 1)
 				)
 			)
@@ -6966,7 +6933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2422d31c-0521-459c-982d-348052fba288")
-		(property "Reference" "C309"
+		(property "Reference" "U309"
 			(at 311.15 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7028,7 +6995,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C309")
+					(reference "U309")
 					(unit 1)
 				)
 			)
@@ -7046,7 +7013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24c9bb2e-d5cc-4f4c-b808-e538f4206ee8")
-		(property "Reference" "C308"
+		(property "Reference" "U308"
 			(at 309.88 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7108,7 +7075,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C308")
+					(reference "U308")
 					(unit 1)
 				)
 			)
@@ -7125,7 +7092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25d66ba4-60af-41c5-a925-50b5fb3ba043")
-		(property "Reference" "DA52"
+		(property "Reference" "U52"
 			(at 518.16 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7216,7 +7183,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "DA52")
+					(reference "U52")
 					(unit 1)
 				)
 			)
@@ -7233,7 +7200,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29676da6-50cd-4e07-bcd5-23bcf257151f")
-		(property "Reference" "DA53"
+		(property "Reference" "U53"
 			(at 441.96 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7324,7 +7291,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "DA53")
+					(reference "U53")
 					(unit 1)
 				)
 			)
@@ -7342,7 +7309,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29bd0538-66ba-4ee4-8220-0c7f7b87d909")
-		(property "Reference" "C322"
+		(property "Reference" "U322"
 			(at 308.61 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7415,7 +7382,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C322")
+					(reference "U322")
 					(unit 1)
 				)
 			)
@@ -7432,7 +7399,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a2828a9-c253-4888-b9cf-ce0caa61c1d1")
-		(property "Reference" "FB13"
+		(property "Reference" "U13"
 			(at 278.13 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7494,7 +7461,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "FB13")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -7511,7 +7478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "335df5de-50ce-4996-8afd-f0ca82657b19")
-		(property "Reference" "C305"
+		(property "Reference" "U305"
 			(at 294.64 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,7 +7540,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C305")
+					(reference "U305")
 					(unit 1)
 				)
 			)
@@ -7590,7 +7557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "370e34c9-0bc0-455c-a81e-f3624fb2ad77")
-		(property "Reference" "GND17"
+		(property "Reference" "U17"
 			(at 430.53 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7649,7 +7616,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND17")
+					(reference "U17")
 					(unit 1)
 				)
 			)
@@ -7666,7 +7633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "383cc456-1c52-4898-aa29-bd3909629fb9")
-		(property "Reference" "GND20"
+		(property "Reference" "U20"
 			(at 308.61 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7725,7 +7692,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND20")
+					(reference "U20")
 					(unit 1)
 				)
 			)
@@ -7743,7 +7710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38d289e4-6c92-48dd-a734-e9503eef1f67")
-		(property "Reference" "R141"
+		(property "Reference" "U141"
 			(at 420.37 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7816,7 +7783,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "R141")
+					(reference "U141")
 					(unit 1)
 				)
 			)
@@ -7833,7 +7800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "409b227a-5d0a-4f45-a456-521b0104812c")
-		(property "Reference" "C311"
+		(property "Reference" "U311"
 			(at 382.27 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7906,7 +7873,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C311")
+					(reference "U311")
 					(unit 1)
 				)
 			)
@@ -7924,7 +7891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ec80b2c-dc3e-4d8c-9535-816fd10f8137")
-		(property "Reference" "C304"
+		(property "Reference" "U304"
 			(at 294.64 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7986,7 +7953,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C304")
+					(reference "U304")
 					(unit 1)
 				)
 			)
@@ -8003,7 +7970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "515e73fd-09b5-4bc4-b222-dcc4649b88b8")
-		(property "Reference" "C315"
+		(property "Reference" "U315"
 			(at 265.43 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8065,7 +8032,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C315")
+					(reference "U315")
 					(unit 1)
 				)
 			)
@@ -8083,7 +8050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "629605da-163f-4c90-8d61-b16e816a2a37")
-		(property "Reference" "R139"
+		(property "Reference" "U139"
 			(at 306.07 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8145,7 +8112,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "R139")
+					(reference "U139")
 					(unit 1)
 				)
 			)
@@ -8162,7 +8129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b5fa351-b1b1-49fe-9e5d-b51dde0ab710")
-		(property "Reference" "DD44"
+		(property "Reference" "U44"
 			(at 425.45 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8331,9 +8298,6 @@
 		(pin "38"
 			(uuid "ca050468-7340-441a-83d0-273a9bc78591")
 		)
-		(pin "41"
-			(uuid "35efcfa2-6ae6-435f-91d4-89e0b916bc62")
-		)
 		(pin "32"
 			(uuid "8ecfbe6c-dc41-4070-84ca-80cf00ac573d")
 		)
@@ -8352,7 +8316,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "DD44")
+					(reference "U44")
 					(unit 1)
 				)
 			)
@@ -8369,7 +8333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cbddf32-eb59-4af9-98ce-958b2fbca1c0")
-		(property "Reference" "FB14"
+		(property "Reference" "U14"
 			(at 332.74 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8431,7 +8395,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "FB14")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -8448,7 +8412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74844c4b-0f94-4431-9e0a-3d8f5617b131")
-		(property "Reference" "GND14"
+		(property "Reference" "U14"
 			(at 382.27 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,7 +8471,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND14")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -8524,7 +8488,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "775f17d6-9247-4815-a65f-ffb37cc606d6")
-		(property "Reference" "DA54"
+		(property "Reference" "U54"
 			(at 518.16 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8615,7 +8579,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "DA54")
+					(reference "U54")
 					(unit 1)
 				)
 			)
@@ -8632,7 +8596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77be91d9-7adb-43d0-9eda-5ea7d475b181")
-		(property "Reference" "ZQ3"
+		(property "Reference" "U3"
 			(at 402.59 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8702,13 +8666,10 @@
 		(pin "1"
 			(uuid "c6f41a04-73f5-42b9-af11-3b7f5ff31040")
 		)
-		(pin "3"
-			(uuid "214e8755-3743-4c30-8861-72ba40bd84b7")
-		)
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "ZQ3")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -8725,7 +8686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8389f22e-50f2-411a-8c31-cb8f92ecff58")
-		(property "Reference" "GND16"
+		(property "Reference" "U16"
 			(at 420.37 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8784,7 +8745,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND16")
+					(reference "U16")
 					(unit 1)
 				)
 			)
@@ -8801,7 +8762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8686d20b-bf96-499c-ba87-0868cbb343d5")
-		(property "Reference" "C312"
+		(property "Reference" "U312"
 			(at 402.59 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8874,7 +8835,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C312")
+					(reference "U312")
 					(unit 1)
 				)
 			)
@@ -8892,7 +8853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "870d8df7-dff9-4c45-9f41-2445a9a92215")
-		(property "Reference" "GND18"
+		(property "Reference" "U18"
 			(at 469.9 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8951,7 +8912,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND18")
+					(reference "U18")
 					(unit 1)
 				)
 			)
@@ -8968,7 +8929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b80a0a3-9c5a-4b4d-b4b9-86cef8f22772")
-		(property "Reference" "C314"
+		(property "Reference" "U314"
 			(at 237.49 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9030,7 +8991,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C314")
+					(reference "U314")
 					(unit 1)
 				)
 			)
@@ -9048,7 +9009,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f5c4afa-f683-45af-80e1-90e7eba87137")
-		(property "Reference" "R142"
+		(property "Reference" "U142"
 			(at 430.53 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9121,7 +9082,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "R142")
+					(reference "U142")
 					(unit 1)
 				)
 			)
@@ -9138,7 +9099,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a29c6156-115e-4880-bebb-fbdb7698a5ef")
-		(property "Reference" "C316"
+		(property "Reference" "U316"
 			(at 250.19 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9200,7 +9161,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C316")
+					(reference "U316")
 					(unit 1)
 				)
 			)
@@ -9218,7 +9179,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7a96fee-6564-4272-88f6-aee215c542c2")
-		(property "Reference" "R137"
+		(property "Reference" "U137"
 			(at 275.59 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9280,7 +9241,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "R137")
+					(reference "U137")
 					(unit 1)
 				)
 			)
@@ -9297,7 +9258,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8d070af-5e44-41c6-bf92-78d7f73e9ddd")
-		(property "Reference" "DA51"
+		(property "Reference" "U51"
 			(at 518.16 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9388,7 +9349,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "DA51")
+					(reference "U51")
 					(unit 1)
 				)
 			)
@@ -9406,7 +9367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d04b6fbb-6340-49a9-a670-38832ff8f2b5")
-		(property "Reference" "L69"
+		(property "Reference" "U69"
 			(at 255.27 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9479,7 +9440,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "L69")
+					(reference "U69")
 					(unit 1)
 				)
 			)
@@ -9497,7 +9458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2c8bea9-770f-4bb2-9358-af737c52a446")
-		(property "Reference" "C306"
+		(property "Reference" "U306"
 			(at 297.18 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9559,7 +9520,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C306")
+					(reference "U306")
 					(unit 1)
 				)
 			)
@@ -9577,7 +9538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e36506f1-0c0f-4032-a96e-bbd494e58dc2")
-		(property "Reference" "C307"
+		(property "Reference" "U307"
 			(at 306.07 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9639,7 +9600,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C307")
+					(reference "U307")
 					(unit 1)
 				)
 			)
@@ -9656,7 +9617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb28529e-8f85-4487-9dca-d42fcbf5b982")
-		(property "Reference" "FB15"
+		(property "Reference" "U15"
 			(at 281.94 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9718,7 +9679,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "FB15")
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -9735,7 +9696,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8522b87-a722-4747-9dc1-1e2bcb386e8a")
-		(property "Reference" "GND15"
+		(property "Reference" "U15"
 			(at 402.59 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9794,7 +9755,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "GND15")
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -9812,7 +9773,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa0bdc7a-eb50-405e-afb7-a2c8aef92012")
-		(property "Reference" "C323"
+		(property "Reference" "U323"
 			(at 262.89 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9874,7 +9835,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C323")
+					(reference "U323")
 					(unit 1)
 				)
 			)
@@ -9891,7 +9852,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb94700a-9c81-4927-bb2a-85a4e7a1c696")
-		(property "Reference" "C321"
+		(property "Reference" "U321"
 			(at 295.91 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9953,7 +9914,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "C321")
+					(reference "U321")
 					(unit 1)
 				)
 			)
@@ -9970,7 +9931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbcef4fc-0e8d-46f1-8f37-0bcc2fef2862")
-		(property "Reference" "J8"
+		(property "Reference" "U8"
 			(at 335.28 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10085,7 +10046,7 @@
 		(instances
 			(project "rfboard"
 				(path "/263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef"
-					(reference "J8")
+					(reference "U8")
 					(unit 1)
 				)
 			)
