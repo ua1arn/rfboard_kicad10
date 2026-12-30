@@ -137,8 +137,12 @@
 			(embedded_fonts no)
 		)
 		(symbol "rfboard_pcad:CAP_1"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -165,7 +169,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11755,7 +11759,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 330.2 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11846,7 +11850,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 91.44 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -12045,7 +12049,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 304.8 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -12136,7 +12140,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 67.31 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -12216,7 +12220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 252.73 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -12307,7 +12311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 292.1 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -12398,7 +12402,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 269.24 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -13523,7 +13527,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 213.36 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -13614,7 +13618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 132.08 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -13884,7 +13888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 240.03 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14163,7 +14167,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 168.91 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14254,7 +14258,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 54.61 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14442,7 +14446,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 227.33 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14533,7 +14537,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 157.48 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14612,7 +14616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 356.87 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -14692,7 +14696,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 281.94 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14783,7 +14787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 80.01 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14965,7 +14969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 144.78 259.08 0)
 			(hide yes)
 			(show_name no)
