@@ -3712,6 +3712,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 118.11) (xy 93.98 118.11)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "0f8d2808-e088-4b64-81af-34ebb0991f7d")
+	)
+	(wire
+		(pts
 			(xy 133.35 97.79) (xy 138.43 97.79)
 		)
 		(stroke
@@ -3752,16 +3762,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 74.93) (xy 325.12 74.93)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "142d4ff7-2c86-4a18-8d17-8dba0a00c464")
-	)
-	(wire
-		(pts
 			(xy 91.44 97.79) (xy 91.44 80.01)
 		)
 		(stroke
@@ -3782,16 +3782,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 77.47) (xy 93.98 77.47)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "18d22061-a1d2-465e-a2f4-a8cd9c176e61")
-	)
-	(wire
-		(pts
 			(xy 298.45 160.02) (xy 293.37 160.02)
 		)
 		(stroke
@@ -3809,6 +3799,16 @@
 			(type default)
 		)
 		(uuid "1bd56f8e-6516-4a85-85ad-08877e068ed0")
+	)
+	(wire
+		(pts
+			(xy 49.53 100.33) (xy 36.83 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c4f270a-1560-4353-94af-d27613fe15d5")
 	)
 	(wire
 		(pts
@@ -3882,6 +3882,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 120.65) (xy 91.44 120.65)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "27a8317e-36c0-4ec1-88c5-b5ed197168ba")
+	)
+	(wire
+		(pts
 			(xy 220.98 238.76) (xy 213.36 238.76)
 		)
 		(stroke
@@ -3909,6 +3919,16 @@
 			(type default)
 		)
 		(uuid "28bce86f-f493-412d-8963-d662cd9b267f")
+	)
+	(wire
+		(pts
+			(xy 86.36 77.47) (xy 93.98 77.47)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "29ee7f57-890d-434b-8ef1-9287ccd0d25f")
 	)
 	(wire
 		(pts
@@ -4092,6 +4112,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 90.17) (xy 36.83 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41e30d3c-2461-443d-bffd-394766b5c088")
+	)
+	(wire
+		(pts
 			(xy 138.43 59.69) (xy 138.43 62.23)
 		)
 		(stroke
@@ -4182,16 +4212,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 120.65) (xy 91.44 120.65)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "49eed15f-71a4-4b6a-8722-196b4fbab881")
-	)
-	(wire
-		(pts
 			(xy 176.53 82.55) (xy 200.66 82.55)
 		)
 		(stroke
@@ -4242,6 +4262,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 92.71) (xy 36.83 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "521c72a3-a1cb-410e-8788-efed17b2457e")
+	)
+	(wire
+		(pts
 			(xy 177.8 92.71) (xy 182.88 92.71)
 		)
 		(stroke
@@ -4272,6 +4302,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 97.79) (xy 36.83 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54fa7d41-72c5-45c8-91c3-805218bcf90f")
+	)
+	(wire
+		(pts
 			(xy 134.62 182.88) (xy 138.43 182.88)
 		)
 		(stroke
@@ -4292,13 +4332,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 123.19) (xy 171.45 123.19)
+			(xy 86.36 82.55) (xy 166.37 82.55)
 		)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
-		(uuid "57fd924a-3d37-41bc-bd3e-28b2b59699ad")
+		(uuid "5c6cfb1f-3b94-4d3a-ade5-931a67b2f585")
 	)
 	(wire
 		(pts
@@ -4319,16 +4359,6 @@
 			(type default)
 		)
 		(uuid "5d6c7335-867f-4eb3-b77f-bffaa73a4983")
-	)
-	(wire
-		(pts
-			(xy 66.04 115.57) (xy 334.01 115.57)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "5db8b8a5-55a2-4a03-a8dc-21f57a54445d")
 	)
 	(wire
 		(pts
@@ -4542,6 +4572,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 123.19) (xy 171.45 123.19)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "70a3df37-0994-452f-9f4d-19c52f260095")
+	)
+	(wire
+		(pts
 			(xy 280.67 87.63) (xy 289.56 87.63)
 		)
 		(stroke
@@ -4609,6 +4649,16 @@
 			(type default)
 		)
 		(uuid "77b01d45-1d03-4259-9c42-414c3a87e71a")
+	)
+	(wire
+		(pts
+			(xy 86.36 80.01) (xy 91.44 80.01)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "7850fdb0-3fde-4b2b-b89a-c7cc1b12a552")
 	)
 	(wire
 		(pts
@@ -4779,16 +4829,6 @@
 			(type default)
 		)
 		(uuid "8b1dbb36-22fd-44c8-a820-28316b43ff8c")
-	)
-	(wire
-		(pts
-			(xy 67.31 82.55) (xy 166.37 82.55)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "8c69780f-d67f-4de3-b871-991c13e2da64")
 	)
 	(wire
 		(pts
@@ -5102,16 +5142,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 80.01) (xy 91.44 80.01)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "b2717b1b-64ba-48f6-9159-3e404b10406f")
-	)
-	(wire
-		(pts
 			(xy 138.43 95.25) (xy 138.43 97.79)
 		)
 		(stroke
@@ -5352,6 +5382,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 105.41) (xy 36.83 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d25b33db-7975-4066-8a8b-8ff48d219aaf")
+	)
+	(wire
+		(pts
 			(xy 138.43 62.23) (xy 134.62 62.23)
 		)
 		(stroke
@@ -5409,6 +5449,16 @@
 			(type default)
 		)
 		(uuid "d6091fd5-511b-4a54-926c-86e8d905a42a")
+	)
+	(wire
+		(pts
+			(xy 86.36 74.93) (xy 325.12 74.93)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "d86ef555-f753-4c0b-8c54-8e9290b41174")
 	)
 	(wire
 		(pts
@@ -5509,6 +5559,16 @@
 			(type default)
 		)
 		(uuid "e3d1e85a-f57b-4155-9df1-212efcd9569e")
+	)
+	(wire
+		(pts
+			(xy 83.82 115.57) (xy 334.01 115.57)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "e3d3e12f-362e-4026-8279-f5c3d0fd1031")
 	)
 	(wire
 		(pts
@@ -5622,16 +5682,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 118.11) (xy 93.98 118.11)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "f1e3f209-fcd0-444e-a1c6-65539e1d48b8")
-	)
-	(wire
-		(pts
 			(xy 213.36 236.22) (xy 228.6 236.22)
 		)
 		(stroke
@@ -5669,6 +5719,16 @@
 			(type default)
 		)
 		(uuid "f5034894-a1f5-4e9b-8873-76fd8a213fdd")
+	)
+	(wire
+		(pts
+			(xy 49.53 102.87) (xy 36.83 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a61c2c-ef85-4a6a-a188-57f0a9e94050")
 	)
 	(wire
 		(pts
@@ -5760,28 +5820,6 @@
 		)
 		(uuid "fd846171-7cf9-4383-a9f1-cb1fd4e52da2")
 	)
-	(global_label "USB2_DM_1"
-		(shape bidirectional)
-		(at 36.83 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "037a30a3-0b43-4f5d-83fe-d8e6f7351a0f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "DVDD1_5V0"
 		(shape bidirectional)
 		(at 224.79 92.71 0)
@@ -5806,7 +5844,7 @@
 	)
 	(global_label "USB2_DP_1"
 		(shape bidirectional)
-		(at 78.74 80.01 180)
+		(at 86.36 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5815,7 +5853,7 @@
 		)
 		(uuid "0d5f98df-e12a-466b-a99e-3817960c7925")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 80.01 0)
+			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5914,18 +5952,18 @@
 			)
 		)
 	)
-	(global_label "USB2_VBUS"
+	(global_label "USB2_DM_1"
 		(shape bidirectional)
-		(at 36.83 92.71 0)
+		(at 49.53 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "21f756ad-74de-4450-a3b6-524825529cda")
+		(uuid "21fd3c5e-ed09-4126-8ca1-3adeb073d0c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 92.71 0)
+			(at 49.53 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6024,28 +6062,6 @@
 			)
 		)
 	)
-	(global_label "USB1_VBUS"
-		(shape bidirectional)
-		(at 36.83 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "292d916f-af7b-436d-8637-19a00edf29d6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "USB0_DP_1"
 		(shape bidirectional)
 		(at 96.52 43.18 0)
@@ -6092,7 +6108,7 @@
 	)
 	(global_label "USB2_DM_1"
 		(shape bidirectional)
-		(at 78.74 77.47 180)
+		(at 86.36 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6101,7 +6117,7 @@
 		)
 		(uuid "2def76e4-2abf-4a19-a5cc-e823ae285610")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 77.47 0)
+			(at 86.36 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6124,28 +6140,6 @@
 		(uuid "2ef16c23-d005-46fe-a059-996f0ec84dab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 232.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "USB1_DM_1"
-		(shape bidirectional)
-		(at 36.83 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "32b66be5-b57b-4e91-b6dd-139bc96a1238")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6290,7 +6284,7 @@
 	)
 	(global_label "USB1_DP_1"
 		(shape bidirectional)
-		(at 78.74 120.65 180)
+		(at 83.82 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6299,7 +6293,7 @@
 		)
 		(uuid "3fa9f8bb-fe72-4ae9-b3b2-eec0a0adbb6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 120.65 0)
+			(at 83.82 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,38 +6394,16 @@
 	)
 	(global_label "USB2_GND"
 		(shape bidirectional)
-		(at 78.74 82.55 0)
+		(at 86.36 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4f9dda14-668a-4b9e-a61f-3969216c459a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "USB2_DP_1"
-		(shape bidirectional)
-		(at 36.83 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5065ce91-d3cb-4139-8a62-3f8ff4b49875")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 102.87 0)
+			(at 86.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6466,16 +6438,16 @@
 	)
 	(global_label "USB1_GND"
 		(shape bidirectional)
-		(at 78.74 123.19 0)
+		(at 83.82 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "5aa29293-e448-4495-805b-fb70ed95dca8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 123.19 0)
+			(at 83.82 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6498,28 +6470,6 @@
 		(uuid "5feb42ef-6e7c-4b2c-965e-868b9ab44320")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 147.32 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "USB2_GND"
-		(shape bidirectional)
-		(at 29.21 123.19 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "62de4c48-909f-4e32-9144-0d9a49780856")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.21 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6596,6 +6546,28 @@
 			)
 		)
 	)
+	(global_label "USB2_GND"
+		(shape bidirectional)
+		(at 26.67 123.19 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c29c450-40f4-4f0a-97a6-0d6f7e743420")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.67 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "HUB1_DM4"
 		(shape bidirectional)
 		(at 87.63 180.34 180)
@@ -6620,16 +6592,16 @@
 	)
 	(global_label "USB2_VBUS"
 		(shape bidirectional)
-		(at 78.74 74.93 0)
+		(at 86.36 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6ddd43a6-ee0c-47b9-87ed-4bdfa70e4bc0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 74.93 0)
+			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6686,16 +6658,16 @@
 	)
 	(global_label "USB1_VBUS"
 		(shape bidirectional)
-		(at 78.74 115.57 0)
+		(at 83.82 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "7cde431a-25cf-450e-a711-aa41c6e8ac98")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 115.57 0)
+			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6806,6 +6778,50 @@
 		(uuid "8b7b08bb-caa5-4462-8c16-0c66cb221a4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 269.24 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB1_DM_1"
+		(shape bidirectional)
+		(at 49.53 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8e3eed21-c12b-4468-a9bb-70248f414658")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB2_VBUS"
+		(shape bidirectional)
+		(at 49.53 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93334443-4d4a-44ce-a83d-c9eb4532545b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,28 +7074,6 @@
 			)
 		)
 	)
-	(global_label "USB1_GND"
-		(shape bidirectional)
-		(at 26.67 123.19 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b6c09599-9cb6-4ca8-a52e-3661a94edb95")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.67 123.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "HUB1_DM2_I"
 		(shape bidirectional)
 		(at 147.32 226.06 180)
@@ -7124,6 +7118,28 @@
 			)
 		)
 	)
+	(global_label "USB1_DP_1"
+		(shape bidirectional)
+		(at 49.53 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bca98b25-1544-4ba9-a99b-52fcbe1aa8f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "POWERON_CPU"
 		(shape bidirectional)
 		(at 292.1 215.9 180)
@@ -7148,7 +7164,7 @@
 	)
 	(global_label "USB1_DM_1"
 		(shape bidirectional)
-		(at 78.74 118.11 180)
+		(at 83.82 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7157,7 +7173,7 @@
 		)
 		(uuid "ccedbeea-2be2-4ccf-9df6-815c8250b654")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 118.11 0)
+			(at 83.82 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7180,6 +7196,28 @@
 		(uuid "d0280eb6-83e0-4225-a286-1774bba2fadd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 220.98 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB1_GND"
+		(shape bidirectional)
+		(at 29.21 123.19 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d78a86cf-16ab-43b7-bc60-bb8273dc8ce6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 29.21 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7224,6 +7262,28 @@
 		(uuid "dac57176-d158-46d5-8975-03c8a48b100d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 280.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB2_DP_1"
+		(shape bidirectional)
+		(at 49.53 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df8ffe71-4185-45e3-949e-1df75d51dec5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7312,6 +7372,28 @@
 		(uuid "e5c2c757-4057-4384-86cd-78c36efb81df")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB1_VBUS"
+		(shape bidirectional)
+		(at 49.53 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e72abe4d-f8f9-485c-b209-65c7e7f92784")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7422,28 +7504,6 @@
 		(uuid "eaf9420c-960a-4d3a-a9fd-c4b0aee62204")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 147.32 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "USB1_DP_1"
-		(shape bidirectional)
-		(at 36.83 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ecc3b751-9aa1-41d4-a242-9186ecff3689")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 36.83 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

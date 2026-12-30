@@ -3374,16 +3374,16 @@
 		(uuid "c8a3b5dd-5340-4815-8b63-805e391d98ad")
 	)
 	(junction
-		(at 260.35 173.99)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "ca1bac09-b58d-4c62-9d32-a9ada4294fe2")
-	)
-	(junction
 		(at 318.77 67.31)
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "dd010487-815e-4813-892b-36113518c59a")
+	)
+	(junction
+		(at 260.35 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea2a2a0b-a196-492b-bce1-8e369c5903a4")
 	)
 	(junction
 		(at 288.29 72.39)
@@ -6629,7 +6629,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 275.59 156.21 0)
+			(at 264.668 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6915,7 +6915,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 275.59 138.43 0)
+			(at 266.446 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
