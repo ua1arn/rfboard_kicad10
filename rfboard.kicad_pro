@@ -1,499 +1,88 @@
 {
-  "board": {
-    "3dviewports": [],
-    "ipc2581": {
-      "bom_rev": "",
-      "dist": "",
-      "distpn": "",
-      "internal_id": "",
-      "mfg": "",
-      "mpn": "",
-      "sch_revision": ""
-    },
-    "layer_pairs": [],
-    "layer_presets": [],
-    "viewports": []
-  },
-  "boards": [],
-  "component_class_settings": {
-    "assignments": [],
-    "meta": {
-      "version": 0
-    },
-    "sheet_component_classes": {
-      "enabled": false
-    }
-  },
-  "cvpcb": {
-    "equivalence_files": []
-  },
-  "erc": {
-    "erc_exclusions": [],
-    "meta": {
-      "version": 0
-    },
-    "pin_map": [
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      [
-        0,
-        2,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        2,
-        2,
-        2,
-        2
-      ],
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        2
-      ],
-      [
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        2,
-        1,
-        1,
-        2
-      ],
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      [
-        1,
-        1,
-        1,
-        1,
-        1,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2
-      ],
-      [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      [
-        0,
-        2,
-        1,
-        2,
-        0,
-        0,
-        1,
-        0,
-        2,
-        2,
-        2,
-        2
-      ],
-      [
-        0,
-        2,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        2,
-        0,
-        0,
-        2
-      ],
-      [
-        0,
-        2,
-        1,
-        1,
-        0,
-        0,
-        1,
-        0,
-        2,
-        0,
-        0,
-        2
-      ],
-      [
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2
-      ]
-    ],
-    "rule_severities": {
-      "bus_definition_conflict": "error",
-      "bus_entry_needed": "error",
-      "bus_to_bus_conflict": "error",
-      "bus_to_net_conflict": "error",
-      "different_unit_footprint": "error",
-      "different_unit_net": "error",
-      "duplicate_reference": "error",
-      "duplicate_sheet_names": "error",
-      "endpoint_off_grid": "warning",
-      "extra_units": "error",
-      "field_name_whitespace": "warning",
-      "footprint_filter": "ignore",
-      "footprint_link_issues": "warning",
-      "four_way_junction": "ignore",
-      "ground_pin_not_ground": "warning",
-      "hier_label_mismatch": "error",
-      "isolated_pin_label": "warning",
-      "label_dangling": "error",
-      "label_multiple_wires": "warning",
-      "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
-      "missing_bidi_pin": "warning",
-      "missing_input_pin": "warning",
-      "missing_power_pin": "error",
-      "missing_unit": "warning",
-      "multiple_net_names": "warning",
-      "net_not_bus_member": "warning",
-      "no_connect_connected": "warning",
-      "no_connect_dangling": "warning",
-      "pin_not_connected": "error",
-      "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
-      "same_local_global_label": "warning",
-      "similar_label_and_power": "warning",
-      "similar_labels": "warning",
-      "similar_power": "warning",
-      "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
-      "stacked_pin_name": "warning",
-      "unannotated": "error",
-      "unconnected_wire_endpoint": "warning",
-      "undefined_netclass": "error",
-      "unit_value_mismatch": "error",
-      "unresolved_variable": "error",
-      "wire_dangling": "error"
-    }
-  },
-  "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
-  },
   "meta": {
     "filename": "rfboard.kicad_pro",
-    "version": 3
-  },
-  "net_settings": {
-    "classes": [
-      {
-        "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Default",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2147483647,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
-        "wire_width": 6
-      }
-    ],
-    "meta": {
-      "version": 5
-    },
-    "net_colors": null,
-    "netclass_assignments": null,
-    "netclass_patterns": []
-  },
-  "pcbnew": {
-    "last_paths": {
-      "idf": "",
-      "netlist": "",
-      "plot": "",
-      "specctra_dsn": "",
-      "vrml": ""
-    },
-    "page_layout_descr_file": ""
-  },
-  "schematic": {
-    "annotate_start_num": 0,
-    "annotation": {
-      "method": 0,
-      "sort_order": 0
-    },
-    "bom_export_filename": "${PROJECTNAME}.csv",
-    "bom_fmt_presets": [],
-    "bom_fmt_settings": {
-      "field_delimiter": ",",
-      "keep_line_breaks": false,
-      "keep_tabs": false,
-      "name": "CSV",
-      "ref_delimiter": ",",
-      "ref_range_delimiter": "",
-      "string_delimiter": "\""
-    },
-    "bom_presets": [],
-    "bom_settings": {
-      "exclude_dnp": false,
-      "fields_ordered": [
-        {
-          "group_by": false,
-          "label": "Reference",
-          "name": "Reference",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Qty",
-          "name": "${QUANTITY}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Value",
-          "name": "Value",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "DNP",
-          "name": "${DNP}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from BOM",
-          "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from Board",
-          "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Footprint",
-          "name": "Footprint",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Datasheet",
-          "name": "Datasheet",
-          "show": true
-        }
-      ],
-      "filter_string": "",
-      "group_symbols": true,
-      "include_excluded_from_bom": true,
-      "name": "Default Editing",
-      "sort_asc": true,
-      "sort_field": "Reference"
-    },
-    "bus_aliases": {},
-    "connection_grid_size": 50.0,
-    "drawing": {
-      "dashed_lines_dash_length_ratio": 12.0,
-      "dashed_lines_gap_length_ratio": 3.0,
-      "default_line_thickness": 6.0,
-      "default_text_size": 50.0,
-      "field_names": [],
-      "hop_over_size_choice": 0,
-      "intersheets_ref_own_page": false,
-      "intersheets_ref_prefix": "",
-      "intersheets_ref_short": false,
-      "intersheets_ref_show": false,
-      "intersheets_ref_suffix": "",
-      "junction_size_choice": 3,
-      "label_size_ratio": 0.375,
-      "operating_point_overlay_i_precision": 3,
-      "operating_point_overlay_i_range": "~A",
-      "operating_point_overlay_v_precision": 3,
-      "operating_point_overlay_v_range": "~V",
-      "overbar_offset_ratio": 1.23,
-      "pin_symbol_size": 25.0,
-      "text_offset_ratio": 0.15
-    },
-    "legacy_lib_dir": "",
-    "legacy_lib_list": [],
-    "meta": {
-      "version": 1
-    },
-    "page_layout_descr_file": "",
-    "plot_directory": "",
-    "reuse_designators": true,
-    "subpart_first_id": 65,
-    "subpart_id_separator": 0,
-    "top_level_sheets": [
-      {
-        "filename": "rfboard.kicad_sch",
-        "name": "rfboard",
-        "uuid": "65b0cf05-2f34-4f9d-87a6-1457f9045145"
-      }
-    ],
-    "used_designators": "C286-287,C289-290,C292,DD45",
-    "variants": []
+    "version": 1
   },
   "sheets": [
     [
-      "65b0cf05-2f34-4f9d-87a6-1457f9045145",
-      "rfboard"
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9",
+      "Root"
     ],
     [
-      "9de69921-4ab5-4b8c-a7d9-b0a762c11eba",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/7658b83e-5c07-4fe7-bc52-2b10d21c8cd3",
       "ATTEN"
     ],
     [
-      "16010cd1-93be-436b-8706-664292552823",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/d3144b48-c420-4373-89e2-b3a328f6d69a",
       "BPF_0_3"
     ],
     [
-      "4ff78593-4f6f-4d5b-a633-86be7ab2f425",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/e4aef33d-04d8-489c-b4e2-d6c57cfd7b24",
       "BPF_4_7"
     ],
     [
-      "22dd63a0-fbe0-4cdd-a743-f6588ba4527f",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/5018be37-d52e-4770-b73b-6e048cccdb30",
       "RXADC"
     ],
     [
-      "cf210409-b80c-4366-946f-1f75247a4d19",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/3b6bce16-3f45-4286-8e63-3fe3d3ba5e74",
       "FPGA"
     ],
     [
-      "5954d8d9-18f2-4d73-a18b-1b36330dffa1",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/d14d97c3-7517-478f-9e83-09afbda4bd57",
       "TXDAC"
     ],
     [
-      "071418e2-17d5-42e1-803e-7777b9c5c501",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/ca2a4384-c97d-4736-a576-47daef728ed4",
       "TXDRIVER"
     ],
     [
-      "360c798b-0d84-458e-95d0-fad984712d11",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/a5429a39-f19e-4c86-8f0f-de2fb4f8e28c",
       "CPU_A733"
     ],
     [
-      "c38ac828-f3ac-4d51-81ba-f3899bd9adb6",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/1e6a4991-0790-4cc6-8e87-eaa9c9e05082",
       "AUDIO"
     ],
     [
-      "669f5539-f8da-4231-b8b1-712954cd14a1",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/1c9b9487-11ee-41e6-8a46-e2b29cf3ae99",
       "USB"
     ],
     [
-      "ca6a96bc-4438-44c1-9557-09200b04292c",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/a0e5a128-518d-4fe9-a703-16c566ecdafb",
       "CPUIOEXT"
     ],
     [
-      "8c30a1ec-4a80-42f7-bcef-a6dd67716ade",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/c50e846d-04e7-4b3e-82b0-a4ac4f63dbf2",
       "IFACES"
     ],
     [
-      "431dcc2e-8e28-42bf-ba16-fd903a376722",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/02aa6e2c-bb0b-4dc0-949f-20bc66fbcf08",
       "HDMI_LVDS"
     ],
     [
-      "163be237-05ce-4a25-9109-e87ae0c73729",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/be85603d-0799-4295-ba41-e721eac94311",
       "POWER"
     ],
     [
-      "34ec7810-b858-4c5e-b244-f6e31daa972b",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/03da68a6-50d1-4c30-b9aa-37a40bee1e52",
       "CONNECTORS"
     ],
     [
-      "1f5cce60-6986-44ca-8a8d-67d5f8907651",
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/f89060d8-0d0b-499a-b5aa-60e87878b5dc",
+      "TPANEL"
+    ],
+    [
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/8876b233-4f75-4c00-86f1-79c00d5588ef",
       "ETHERNET"
+    ],
+    [
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/eeba3970-fe81-426e-9e49-8a29b2f7fb45",
+      "POWERTABLE"
+    ],
+    [
+      "263037f1-dc19-4bc8-b44c-fdd1813696a9/5be29479-40c8-4238-ac00-51611b8357ba",
+      "Sheet1"
     ]
-  ],
-  "text_variables": {},
-  "tuning_profiles": {
-    "meta": {
-      "version": 0
-    },
-    "tuning_profiles_impedance_geometric": []
-  }
+  ]
 }
