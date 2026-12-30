@@ -2123,8 +2123,8 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:SOT23-5"
-				(at 0 0 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0.508 3.302 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2255,6 +2255,24 @@
 						)
 					)
 				)
+				(pin power_in line
+					(at 3.81 -11.43 180)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
 				(pin passive line
 					(at 12.7 -5.08 180)
 					(length 5.08)
@@ -2266,6 +2284,24 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 3.81 -15.24 180)
+					(length 7.62)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2709,7 +2745,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:SOT23-6"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8778,7 +8814,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
 			(at 135.89 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -9039,7 +9075,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-5"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 214.63 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -9091,6 +9127,12 @@
 		)
 		(pin "4"
 			(uuid "c3dbd25d-29f9-4de1-b4c5-bdafbf3d429a")
+		)
+		(pin "3"
+			(uuid "950fd880-8b48-4b5a-9311-f3a11b009600")
+		)
+		(pin "5"
+			(uuid "05492358-7c6e-4a9f-bb24-78b81faa5c9d")
 		)
 		(instances
 			(project "rfboard"
@@ -9482,7 +9524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
 			(at 135.89 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -10210,7 +10252,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-5"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 214.63 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -10262,6 +10304,12 @@
 		)
 		(pin "2"
 			(uuid "9d43289f-31e9-47cb-8372-9dbcaaf8dbc7")
+		)
+		(pin "3"
+			(uuid "3f93b681-e59a-4d8a-8809-3077c37b5bcc")
+		)
+		(pin "5"
+			(uuid "64ed24a9-ab31-4b61-8ea6-52fcef8d8085")
 		)
 		(instances
 			(project "rfboard"
@@ -10393,7 +10441,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-5"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 213.36 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -10446,6 +10494,12 @@
 		(pin "4"
 			(uuid "5b1d3e0d-df7f-4749-a67d-39033fa2043b")
 		)
+		(pin "5"
+			(uuid "9aeb2a03-13e9-4754-9414-7f44bda767b9")
+		)
+		(pin "3"
+			(uuid "e79d1bb4-a431-433b-9022-3964207af9ed")
+		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/738ff9b2-f7dc-4851-941f-97db53ac0a08"
@@ -10486,7 +10540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-5"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 			(at 214.63 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -10538,6 +10592,12 @@
 		)
 		(pin "4"
 			(uuid "b1dcb1ba-b9a3-46e4-8139-a278af6f7f30")
+		)
+		(pin "5"
+			(uuid "1652d03d-69c6-43ae-b929-ab1f51a95094")
+		)
+		(pin "3"
+			(uuid "c6ec65d3-90b8-4af5-8d2d-2eb5f4ffbaf3")
 		)
 		(instances
 			(project "rfboard"

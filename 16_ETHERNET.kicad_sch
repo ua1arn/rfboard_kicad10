@@ -8,6 +8,289 @@
 		(title "ETHERNET")
 	)
 	(lib_symbols
+		(symbol "Device:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "rfboard_pcad:CAP_1__CAP_0805_1__CAP_0805__CC0805"
 			(pin_names
 				(offset 1.016)
@@ -1476,206 +1759,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "rfboard_pcad:QUARTZ_1__MQ0705_1__MQ0705"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "rfboard_pcad:MQ0705"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "QUARTZ_1__MQ0705_1__MQ0705_0_1"
-				(polyline
-					(pts
-						(xy 8.04 2) (xy 8.04 -2)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.04 0) (xy 7.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 9.04 3) (xy 11.04 3)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 9.04 -3) (xy 9.04 3)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.04 3) (xy 11.04 -3)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.04 -3) (xy 9.04 -3)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.04 2) (xy 12.04 -2)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.04 0) (xy 12.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "QUARTZ_1__MQ0705_1__MQ0705_1_1"
-				(pin passive line
-					(at 20.32 0 180)
-					(length 7.62)
-					(name "~"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 7.62)
-					(name "~"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "rfboard_pcad:RES_1__RES_0805_1__RES_0805__CC0805"
 			(pin_names
 				(offset 1.016)
@@ -2943,6 +3026,12 @@
 		(uuid "0175b61d-c278-45f7-90fa-af0c81687855")
 	)
 	(junction
+		(at 217.17 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03ecd786-fa6d-489e-8c5c-cb715116f013")
+	)
+	(junction
 		(at 120.65 77.47)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -3039,16 +3128,16 @@
 		(uuid "bed179a1-064b-40fe-98d8-def540fb4207")
 	)
 	(junction
-		(at 196.85 57.15)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "bf3595ca-cadb-447f-b8e4-942e7674de77")
-	)
-	(junction
 		(at 252.73 176.53)
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "bfa66219-6425-4ba5-96f2-91a664815817")
+	)
+	(junction
+		(at 196.85 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c27022b4-0af3-499a-bf43-b737942c8f0e")
 	)
 	(junction
 		(at 304.8 91.44)
@@ -3061,12 +3150,6 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "d47d81b0-6330-406a-a227-83ad34a455b7")
-	)
-	(junction
-		(at 217.17 57.15)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "d782c3c9-8c57-4759-8993-f9ece61aed18")
 	)
 	(junction
 		(at 124.46 101.6)
@@ -3209,6 +3292,16 @@
 			(type default)
 		)
 		(uuid "10c147a8-05b5-4d1e-b8fa-ef9b8b42e5e2")
+	)
+	(wire
+		(pts
+			(xy 217.17 57.15) (xy 217.17 60.96)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "1238b72b-3222-40c3-a781-322221d8632b")
 	)
 	(wire
 		(pts
@@ -3399,6 +3492,16 @@
 			(type default)
 		)
 		(uuid "372bda0f-d53e-4d86-a176-c4f588d9fac0")
+	)
+	(wire
+		(pts
+			(xy 196.85 57.15) (xy 196.85 60.96)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "37895b9b-d711-47f0-b21e-07eab5a1b0af")
 	)
 	(wire
 		(pts
@@ -3652,23 +3755,13 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 68.58) (xy 217.17 71.12)
+			(xy 217.17 68.58) (xy 217.17 72.39)
 		)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
 		(uuid "65a6fcfd-44ec-40f9-a587-c089026521ae")
-	)
-	(wire
-		(pts
-			(xy 196.85 46.99) (xy 196.85 57.15)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "6694b0cf-3263-48bd-9271-a09e7901fa5e")
 	)
 	(wire
 		(pts
@@ -4202,6 +4295,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 71.12) (xy 205.74 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4f2fdf5-05ef-4c0a-8502-447590e17206")
+	)
+	(wire
+		(pts
 			(xy 110.49 133.35) (xy 110.49 128.27)
 		)
 		(stroke
@@ -4242,17 +4345,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 57.15) (xy 217.17 60.96)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "bb2aefe8-b49f-44d5-bdba-cfae581bd861")
-	)
-	(wire
-		(pts
-			(xy 196.85 57.15) (xy 196.85 60.96)
+			(xy 196.85 46.99) (xy 196.85 57.15)
 		)
 		(stroke
 			(width 0.254)
@@ -4382,6 +4475,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 57.15) (xy 196.85 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf7ca4f8-1d55-4976-98fd-4a66bcf33712")
+	)
+	(wire
+		(pts
 			(xy 120.65 77.47) (xy 133.35 77.47)
 		)
 		(stroke
@@ -4439,6 +4542,16 @@
 			(type default)
 		)
 		(uuid "d5795a5a-daf1-41ab-808a-903e4d179423")
+	)
+	(wire
+		(pts
+			(xy 209.55 57.15) (xy 217.17 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d79d45a5-9bd6-49c1-a3ee-97ddfe829f12")
 	)
 	(wire
 		(pts
@@ -7670,6 +7783,114 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Crystal_GND24")
+		(at 205.74 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31b6fc12-ea5a-463c-9dcd-a196f085b180")
+		(property "Reference" "Y3"
+			(at 205.74 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "25.000 MHz"
+			(at 205.74 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_SMD_EuroQuartz_MQ-4Pin_7.0x5.0mm"
+			(at 205.74 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Four pin crystal, GND on pins 2 and 4"
+			(at 205.74 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+			(at 205.74 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+			(at 205.74 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "071a90d0-d8e5-48e1-b963-86eb09c4807f")
+		)
+		(pin "1"
+			(uuid "97ed8aae-e321-49b5-b3f6-b2132f6da68a")
+		)
+		(pin "2"
+			(uuid "c13fe285-5cfd-4183-8bb7-1c2c2017a6c6")
+		)
+		(pin "4"
+			(uuid "41c0a5db-b294-4cda-a91f-38f58ca05b47")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/22c6b3a2-dc84-432a-a065-1d80d7ea251e"
+					(reference "Y3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "rfboard_pcad:GND_1__GND")
 		(at 284.48 198.12 0)
 		(mirror y)
@@ -8298,7 +8519,7 @@
 	)
 	(symbol
 		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 217.17 71.12 0)
+		(at 205.74 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8306,9 +8527,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5e5d41a9-cb5c-4afb-8b9b-f250fc2e9eae")
-		(property "Reference" "GND15"
-			(at 214.63 76.2 0)
+		(uuid "533ca4f0-0357-49f5-8c53-498d038db5fe")
+		(property "Reference" "GND23"
+			(at 203.2 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8318,7 +8539,7 @@
 			)
 		)
 		(property "Value" "GND_1"
-			(at 217.17 73.66 0)
+			(at 205.74 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8328,7 +8549,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 71.12 0)
+			(at 205.74 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8339,7 +8560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 71.12 0)
+			(at 205.74 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8350,7 +8571,83 @@
 			)
 		)
 		(property "Description" ""
-			(at 217.17 71.12 0)
+			(at 205.74 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "371088dd-d5a2-494d-a6a2-a0f03654c1e5")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/22c6b3a2-dc84-432a-a065-1d80d7ea251e"
+					(reference "GND23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "rfboard_pcad:GND_1__GND")
+		(at 217.17 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e5d41a9-cb5c-4afb-8b9b-f250fc2e9eae")
+		(property "Reference" "GND15"
+			(at 214.63 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_1"
+			(at 217.17 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 217.17 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8599,96 +8896,6 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/22c6b3a2-dc84-432a-a065-1d80d7ea251e"
 					(reference "C323")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rfboard_pcad:QUARTZ_1__MQ0705_1__MQ0705")
-		(at 217.17 57.15 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69833ceb-bc73-4eb9-9c0c-3e0959c5971f")
-		(property "Reference" "ZQ3"
-			(at 224.79 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "25.000 MHz"
-			(at 212.09 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rfboard_pcad:MQ0705"
-			(at 217.17 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 217.17 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "SMD07050C4"
-			(at 217.17 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fb75fb85-b2a6-4cbf-9761-1ac7a0bafea4")
-		)
-		(pin "4"
-			(uuid "9ff50a11-b5c1-4e64-ab40-a29e9868d5e0")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/22c6b3a2-dc84-432a-a065-1d80d7ea251e"
-					(reference "ZQ3")
 					(unit 1)
 				)
 			)

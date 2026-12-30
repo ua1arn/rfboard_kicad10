@@ -1833,7 +1833,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:SOT23-5"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13357,7 +13357,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SOT23-5"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
 			(at 83.82 175.26 0)
 			(hide yes)
 			(show_name no)
