@@ -9,8 +9,12 @@
 	)
 	(lib_symbols
 		(symbol "rfboard_pcad:BAS16_N_1"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -37,7 +41,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23_HandSoldering"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -122,9 +126,9 @@
 			)
 			(symbol "BAS16_N_1_1_1"
 				(pin passive line
-					(at 7.62 -2.54 180)
+					(at -5.08 -2.54 0)
 					(length 5.08)
-					(name "K"
+					(name "A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -140,16 +144,16 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 7.62 -2.54 180)
 					(length 5.08)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.016 1.016)
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1262,7 +1266,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1280,7 +1284,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1414,7 +1418,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1432,7 +1436,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1685,7 +1689,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1703,7 +1707,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1721,7 +1725,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1739,7 +1743,7 @@
 				(pin passive line
 					(at 20.32 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1757,7 +1761,7 @@
 				(pin passive line
 					(at 20.32 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1891,7 +1895,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1909,7 +1913,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1927,7 +1931,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1945,7 +1949,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1963,7 +1967,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1981,7 +1985,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1999,7 +2003,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2017,7 +2021,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -8187,7 +8191,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23_HandSoldering"
 			(at 356.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8234,7 +8238,7 @@
 		(pin "1"
 			(uuid "3e6a15cb-f75e-404a-9cb2-27819f91bdfa")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "01904ddd-b4a1-4e4b-a9d3-5885a6f31974")
 		)
 		(instances

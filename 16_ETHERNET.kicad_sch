@@ -228,7 +228,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 3.175)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -246,7 +246,7 @@
 				(pin passive line
 					(at 7.62 0 180)
 					(length 3.175)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -831,6 +831,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "rfboard_pcad:GND_1"
+			(power global)
 			(pin_names
 				(offset 1.016)
 			)
@@ -1044,7 +1045,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1062,7 +1063,7 @@
 				(pin passive line
 					(at 30.48 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1080,7 +1081,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1098,7 +1099,7 @@
 				(pin passive line
 					(at 30.48 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1116,7 +1117,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1134,7 +1135,7 @@
 				(pin passive line
 					(at 30.48 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1152,7 +1153,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1170,7 +1171,7 @@
 				(pin passive line
 					(at 30.48 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1188,7 +1189,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1206,7 +1207,7 @@
 				(pin passive line
 					(at 30.48 -10.16 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1224,7 +1225,7 @@
 				(pin passive line
 					(at 0 -12.7 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1242,7 +1243,7 @@
 				(pin passive line
 					(at 30.48 -12.7 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1260,7 +1261,7 @@
 				(pin passive line
 					(at 0 -15.24 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1278,7 +1279,7 @@
 				(pin passive line
 					(at 30.48 -15.24 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1296,7 +1297,7 @@
 				(pin passive line
 					(at 0 -17.78 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1314,7 +1315,7 @@
 				(pin passive line
 					(at 30.48 -17.78 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1496,7 +1497,7 @@
 				(pin passive line
 					(at 20.32 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1514,7 +1515,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1522,25 +1523,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1667,7 +1649,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1685,7 +1667,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2536,25 +2518,6 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
@@ -2674,7 +2637,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2692,7 +2655,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2710,7 +2673,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2728,7 +2691,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2746,7 +2709,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2764,7 +2727,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2782,7 +2745,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2800,7 +2763,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6823,9 +6786,6 @@
 		(pin "26"
 			(uuid "e6e87b02-956c-48bc-9a50-045a7c888c06")
 		)
-		(pin "41"
-			(uuid "262da766-425f-4d19-8b41-2adb88c0b00b")
-		)
 		(pin "31"
 			(uuid "5ecc9d98-9b3b-4fa1-b693-2dd0894614b9")
 		)
@@ -9267,9 +9227,6 @@
 		)
 		(pin "2"
 			(uuid "92826113-93d1-4e7a-aacf-b21e67fa06be")
-		)
-		(pin "3"
-			(uuid "1c1814cd-e652-4f41-85f6-435af3a3dada")
 		)
 		(instances
 			(project "rfboard"

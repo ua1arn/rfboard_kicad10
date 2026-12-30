@@ -9,8 +9,12 @@
 	)
 	(lib_symbols
 		(symbol "rfboard_pcad:BAS16_N_1"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -37,7 +41,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23_HandSoldering"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -122,9 +126,9 @@
 			)
 			(symbol "BAS16_N_1_1_1"
 				(pin passive line
-					(at 7.62 -2.54 180)
+					(at -5.08 -2.54 0)
 					(length 5.08)
-					(name "K"
+					(name "A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -140,16 +144,16 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 7.62 -2.54 180)
 					(length 5.08)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.016 1.016)
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -380,7 +384,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 3.175)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -398,7 +402,7 @@
 				(pin passive line
 					(at 7.62 0 180)
 					(length 3.175)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -532,7 +536,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -550,7 +554,7 @@
 				(pin passive line
 					(at 25.4 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -568,7 +572,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -586,7 +590,7 @@
 				(pin passive line
 					(at 25.4 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -604,7 +608,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -622,7 +626,7 @@
 				(pin passive line
 					(at 25.4 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1438,7 +1442,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1456,7 +1460,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1590,7 +1594,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1608,7 +1612,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6240,7 +6244,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23_HandSoldering"
 			(at 217.17 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -6287,7 +6291,7 @@
 		(pin "1"
 			(uuid "c07ca8d5-ea15-46a1-a3ed-7d902add6f9d")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "f6c86bc9-3160-4a28-8e0d-e29d7315fd71")
 		)
 		(instances
@@ -9790,7 +9794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23_HandSoldering"
 			(at 240.03 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9834,7 +9838,7 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "c3b5820c-41db-4f2e-bbb2-50b4ecd1ea30")
 		)
 		(pin "1"
@@ -11146,7 +11150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23_HandSoldering"
 			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -11193,7 +11197,7 @@
 		(pin "1"
 			(uuid "fbcf54eb-105b-4342-92be-683997f91abe")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "d23e098d-4e78-43cf-831c-1750b3c3c57b")
 		)
 		(instances

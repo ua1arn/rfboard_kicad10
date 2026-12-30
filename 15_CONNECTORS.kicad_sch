@@ -1016,7 +1016,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1034,7 +1034,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1052,7 +1052,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1070,7 +1070,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1088,7 +1088,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1106,7 +1106,7 @@
 				(pin passive line
 					(at 0 -12.7 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1124,7 +1124,7 @@
 				(pin passive line
 					(at 0 -15.24 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1142,7 +1142,7 @@
 				(pin passive line
 					(at 0 -17.78 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1160,7 +1160,7 @@
 				(pin passive line
 					(at 0 -20.32 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1178,7 +1178,7 @@
 				(pin passive line
 					(at 0 -22.86 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1196,7 +1196,7 @@
 				(pin passive line
 					(at 0 -25.4 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1214,7 +1214,7 @@
 				(pin passive line
 					(at 0 -27.94 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1232,7 +1232,7 @@
 				(pin passive line
 					(at 0 -30.48 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1250,7 +1250,7 @@
 				(pin passive line
 					(at 0 -33.02 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1268,7 +1268,7 @@
 				(pin passive line
 					(at 0 -35.56 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1286,7 +1286,7 @@
 				(pin passive line
 					(at 0 -38.1 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1304,7 +1304,7 @@
 				(pin passive line
 					(at 0 -40.64 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1322,7 +1322,7 @@
 				(pin passive line
 					(at 0 -43.18 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1340,7 +1340,7 @@
 				(pin passive line
 					(at 0 -45.72 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1358,7 +1358,7 @@
 				(pin passive line
 					(at 0 -48.26 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1376,7 +1376,7 @@
 				(pin passive line
 					(at 0 -50.8 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1394,7 +1394,7 @@
 				(pin passive line
 					(at 0 -53.34 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1412,7 +1412,7 @@
 				(pin passive line
 					(at 0 -55.88 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1430,7 +1430,7 @@
 				(pin passive line
 					(at 0 -58.42 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1448,7 +1448,7 @@
 				(pin passive line
 					(at 0 -60.96 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1466,7 +1466,7 @@
 				(pin passive line
 					(at 0 -63.5 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1484,7 +1484,7 @@
 				(pin passive line
 					(at 0 -66.04 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1502,7 +1502,7 @@
 				(pin passive line
 					(at 0 -68.58 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1520,7 +1520,7 @@
 				(pin passive line
 					(at 0 -71.12 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1538,7 +1538,7 @@
 				(pin passive line
 					(at 0 -73.66 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1556,7 +1556,7 @@
 				(pin passive line
 					(at 0 -76.2 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1574,7 +1574,7 @@
 				(pin passive line
 					(at 0 -78.74 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1592,7 +1592,7 @@
 				(pin passive line
 					(at 0 -81.28 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1610,7 +1610,7 @@
 				(pin passive line
 					(at 0 -83.82 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1628,7 +1628,7 @@
 				(pin passive line
 					(at 0 -86.36 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1646,7 +1646,7 @@
 				(pin passive line
 					(at 0 -88.9 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1664,7 +1664,7 @@
 				(pin passive line
 					(at 0 -91.44 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1682,7 +1682,7 @@
 				(pin passive line
 					(at 0 -93.98 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1700,7 +1700,7 @@
 				(pin passive line
 					(at 0 -96.52 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1718,7 +1718,7 @@
 				(pin passive line
 					(at 0 -99.06 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1726,44 +1726,6 @@
 						)
 					)
 					(number "40"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "41"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "RFGND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "42"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1890,7 +1852,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1908,7 +1870,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1926,7 +1888,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1944,7 +1906,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1962,7 +1924,7 @@
 				(pin passive line
 					(at 0 -10.16 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2096,7 +2058,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2114,7 +2076,7 @@
 				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2304,25 +2266,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(hide yes)
-					(name "DVDD1_3V3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3077,7 +3020,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3095,7 +3038,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3113,7 +3056,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3131,7 +3074,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3149,7 +3092,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3167,7 +3110,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3185,7 +3128,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3203,7 +3146,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3337,7 +3280,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3355,7 +3298,7 @@
 				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3373,7 +3316,7 @@
 				(pin passive line
 					(at 0 -5.08 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3391,7 +3334,7 @@
 				(pin passive line
 					(at 0 -7.62 0)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3409,7 +3352,7 @@
 				(pin passive line
 					(at 22.86 -7.62 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3427,7 +3370,7 @@
 				(pin passive line
 					(at 22.86 -5.08 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3445,7 +3388,7 @@
 				(pin passive line
 					(at 22.86 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3463,7 +3406,7 @@
 				(pin passive line
 					(at 22.86 0 180)
 					(length 7.62)
-					(name ""
+					(name "~"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -8328,9 +8271,6 @@
 		(pin "2"
 			(uuid "20b696b4-5b11-4002-9d13-c1c7b76512b0")
 		)
-		(pin "5"
-			(uuid "d64d5aea-f5a6-48ac-9b0a-d988f32fdac5")
-		)
 		(pin "3"
 			(uuid "cc4bc9d3-35b2-45e4-b3f3-dbc18ddfef91")
 		)
@@ -10647,9 +10587,6 @@
 		(pin "2"
 			(uuid "e45b7493-ad89-451e-aa79-904c4ab2a942")
 		)
-		(pin "5"
-			(uuid "725009b5-5c83-4336-b38a-6ad4afcdd3e6")
-		)
 		(instances
 			(project "rfboard"
 				(path "/3194498c-92d5-4abf-af04-b0b3564218f5/b164b9f7-a081-4ea8-91c7-ead34bc75a2c"
@@ -10910,9 +10847,6 @@
 		(pin "37"
 			(uuid "97e11cfa-74f3-4db5-ad1f-3711247b37f9")
 		)
-		(pin "41"
-			(uuid "36eb5239-ce8e-4aef-beea-c107701c73c0")
-		)
 		(pin "29"
 			(uuid "1d828d5d-0668-4a06-99ec-d9a12ea8f1a7")
 		)
@@ -10936,9 +10870,6 @@
 		)
 		(pin "40"
 			(uuid "5bbdaada-525e-4ba3-83c3-b80d6a2ca268")
-		)
-		(pin "42"
-			(uuid "36ba5e4f-acfd-40dd-8641-d6a0dc7c8170")
 		)
 		(instances
 			(project "rfboard"
@@ -11029,9 +10960,6 @@
 		)
 		(pin "2"
 			(uuid "b7e7ddda-91f9-4c42-8d5c-54ad837cd88d")
-		)
-		(pin "5"
-			(uuid "d0e61b15-1f0c-4feb-b6eb-db1e93abd74f")
 		)
 		(pin "3"
 			(uuid "8077a1dd-dfcc-484e-a6b8-d31b3aa06839")
@@ -11307,9 +11235,6 @@
 		)
 		(pin "3"
 			(uuid "06fdf953-1a3b-4991-a04e-6cdc56dc3310")
-		)
-		(pin "5"
-			(uuid "2e9ed44e-4a86-491c-a254-7e596d9472d0")
 		)
 		(instances
 			(project "rfboard"
