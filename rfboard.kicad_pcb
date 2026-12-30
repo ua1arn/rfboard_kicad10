@@ -2257,7 +2257,7 @@
 		(layer "F.Cu")
 		(uuid "0566d4ab-ec1d-44cc-a7b7-bc27bf5422d8")
 		(at 79 84)
-		(property "Reference" ""
+		(property "Reference" "xxx1"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2268,7 +2268,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "xxx1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "900575f5-c635-4900-8905-4f1e4ad32235")
@@ -2300,6 +2300,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -7341,7 +7342,7 @@
 		(layer "F.Cu")
 		(uuid "094f408a-06f8-42a8-9da7-729036b24a4e")
 		(at 196 108)
-		(property "Reference" ""
+		(property "Reference" "xxx4"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7352,7 +7353,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "xxx1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "b198ea47-4d92-4432-b482-d088bb963eca")
@@ -16815,6 +16816,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center -2.5 -44.00042)
@@ -19523,7 +19525,7 @@
 				(pins "1")
 			)
 		)
-		(attr dnp)
+		(attr exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0)
@@ -29279,7 +29281,7 @@
 		(layer "F.Cu")
 		(uuid "2e17aed8-97e7-49ee-ab87-fd2eabc01573")
 		(at 54 262.99876)
-		(property "Reference" ""
+		(property "Reference" "xxx15"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -29290,7 +29292,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "xxx1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "99784a93-0ce7-490f-95c0-9cf386061f66")
@@ -29322,6 +29324,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -41135,7 +41138,7 @@
 		(layer "F.Cu")
 		(uuid "4493cd03-5e80-4206-af0c-17b63a740032")
 		(at 196 262.99876)
-		(property "Reference" ""
+		(property "Reference" "xxx6"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -41146,7 +41149,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "xxx1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "07a324cd-36a2-4a6c-88fd-9fb459025316")
@@ -41178,6 +41181,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -92461,7 +92465,7 @@
 		(layer "F.Cu")
 		(uuid "aa0b91ab-c82b-44bf-b1af-5c4c96ca7c40")
 		(at 54 108)
-		(property "Reference" ""
+		(property "Reference" "xxx3"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -92472,7 +92476,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "xxx1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "ff3d7c79-9ef4-4e46-b836-117bf423c4d9")
@@ -92504,6 +92508,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -112731,7 +112736,7 @@
 		(layer "F.Cu")
 		(uuid "d303ebfd-eaa0-4eb6-ac40-67b44259a04f")
 		(at 171 84)
-		(property "Reference" ""
+		(property "Reference" "xxx2"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -112742,7 +112747,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "xxx1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "ed8fdb82-40c4-4d25-8e83-cc99d9bce485")
@@ -112774,6 +112779,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
