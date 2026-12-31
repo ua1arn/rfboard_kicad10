@@ -2147,7 +2147,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:TSSOP28A"
+			(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9450,7 +9450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:TSSOP28A"
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
 			(at 158.75 213.36 0)
 			(hide yes)
 			(show_name no)

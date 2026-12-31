@@ -8,6 +8,163 @@
 		(title "TXDRIVER")
 	)
 	(lib_symbols
+		(symbol "Regulator_Linear:MC78M05_TO252"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MC78M05_TO252"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MC78M00-D.PDF"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Positive 500mA 35V Linear Regulator, Fixed Output 5V, TO-252 (D-PAK)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Voltage Regulator 500mA Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?252*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MC78M05_TO252_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MC78M05_TO252_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "rfboard_pcad:CAP_1__CAP_0805_1__CAP_0805__CC0805"
 			(pin_names
 				(offset 1.016)
@@ -290,176 +447,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "rfboard_pcad:REG3PIN_1__78MXX_1__78MXX__DPAK"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "rfboard_pcad:DPAK"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "REG3PIN_1__78MXX_1__78MXX__DPAK_0_1"
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 17.78 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 2.54) (xy 17.78 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -5.08) (xy 7.62 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "REG3PIN_1__78MXX_1__78MXX__DPAK_1_1"
-				(pin passive line
-					(at 0 0 0)
-					(length 7.62)
-					(name "IN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 0 180)
-					(length 7.62)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -12.7 90)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -803,7 +790,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:SO-G14/G3.3"
+			(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1830,16 +1817,16 @@
 		(uuid "35832422-bd0d-4a73-b6fc-38a9f2ebf272")
 	)
 	(junction
-		(at 153.67 62.23)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "4110eb69-7639-4cac-9ad8-c3392f7b2dab")
-	)
-	(junction
 		(at 283.21 87.63)
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "48ac66c1-100b-4bbb-8c51-a04457b39424")
+	)
+	(junction
+		(at 153.67 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "645f32b2-ce4e-430e-a5bc-71cda3a8140e")
 	)
 	(junction
 		(at 238.76 62.23)
@@ -2173,7 +2160,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 62.23) (xy 166.37 62.23)
+			(xy 153.67 62.23) (xy 160.02 62.23)
 		)
 		(stroke
 			(width 0.254)
@@ -2673,7 +2660,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 74.93) (xy 179.07 78.74)
+			(xy 184.15 69.85) (xy 184.15 73.66)
 		)
 		(stroke
 			(width 0.254)
@@ -2710,6 +2697,16 @@
 			(type default)
 		)
 		(uuid "bf15568e-05c9-4358-80a6-593de5053c71")
+	)
+	(wire
+		(pts
+			(xy 160.02 62.23) (xy 176.53 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4fc86bf-b4fb-4e25-9691-91a6b058db56")
 	)
 	(wire
 		(pts
@@ -2873,7 +2870,7 @@
 	)
 	(global_label "XV12V_PA"
 		(shape bidirectional)
-		(at 158.75 62.23 0)
+		(at 160.02 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2882,7 +2879,7 @@
 		)
 		(uuid "00e7bca5-6762-47db-b8bf-474d5cb0c8b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.75 62.23 0)
+			(at 160.02 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2917,7 +2914,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 179.07 78.74 270)
+		(at 184.15 73.66 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2926,7 +2923,7 @@
 		)
 		(uuid "118e4bdf-8742-4dbb-8f58-196a2c38d8ba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.07 78.74 0)
+			(at 184.15 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3789,6 +3786,90 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Linear:MC78M05_TO252")
+		(at 184.15 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cc3f843-0d78-4a61-912b-c0f1a3a3263b")
+		(property "Reference" "DA55"
+			(at 184.15 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L78M10"
+			(at 184.15 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 184.15 56.515 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MC78M00-D.PDF"
+			(at 184.15 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Positive 500mA 35V Linear Regulator, Fixed Output 5V, TO-252 (D-PAK)"
+			(at 184.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "2ca290f0-cfeb-487f-89e1-527277f3c491")
+		)
+		(pin "1"
+			(uuid "03c97cac-6643-4299-82d0-15b49b5d2380")
+		)
+		(pin "2"
+			(uuid "36e584c7-87d6-456b-b2bf-c01a594cb4ae")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/b97066ee-98d0-4b1b-a8ae-52d9c223dd27"
+					(reference "DA55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "rfboard_pcad:CAP_1__CAP_0805_1__CAP_0805__CC0805")
 		(at 223.52 114.3 90)
 		(unit 1)
@@ -4078,7 +4159,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G14/G3.3"
+		(property "Footprint" "Package_SO:SO-14_3.9x8.65mm_P1.27mm"
 			(at 167.64 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4518,99 +4599,6 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/b97066ee-98d0-4b1b-a8ae-52d9c223dd27"
 					(reference "C200")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rfboard_pcad:REG3PIN_1__78MXX_1__78MXX__DPAK")
-		(at 166.37 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d9f3354-1625-4bf5-b36a-f65a7ec3ed3a")
-		(property "Reference" "DA55"
-			(at 179.07 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "L78M10"
-			(at 182.88 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rfboard_pcad:DPAK"
-			(at 166.37 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 166.37 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "L78M10ABDT-TR"
-			(at 166.37 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "507c87ac-09a2-4f8e-9769-29d72593b23a")
-		)
-		(pin "2"
-			(uuid "6a02f8aa-1da1-4b3e-aecf-0579459260c5")
-		)
-		(pin "3"
-			(uuid "c58876d0-00f4-4134-84a1-5f88a0a70d6f")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/b97066ee-98d0-4b1b-a8ae-52d9c223dd27"
-					(reference "DA55")
 					(unit 1)
 				)
 			)

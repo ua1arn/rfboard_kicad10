@@ -293,7 +293,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:PLD-10S"
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -589,7 +589,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:PLD-6S"
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12397,7 +12397,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:PLD-6S"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD"
 			(at 147.32 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -15031,7 +15031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:PLD-10S"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD"
 			(at 55.88 194.31 0)
 			(hide yes)
 			(show_name no)
