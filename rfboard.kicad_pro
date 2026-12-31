@@ -706,7 +706,7 @@
         "uuid": "bcde0589-5c5e-484b-8000-a2eeb236d039"
       }
     ],
-    "used_designators": "DD47,J1,Q1-3,GND22-23,Y1-3,U1-2,#PWR1-8",
+    "used_designators": "DD47,J1-2,J11,Q1-3,GND22-23,Y1-3,U1-2,#PWR1-17,C225,C288,DA57,SW1-2",
     "variants": []
   },
   "sheets": [

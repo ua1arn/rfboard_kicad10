@@ -8,6 +8,296 @@
 		(title "AUDIO")
 	)
 	(lib_symbols
+		(symbol "Amplifier_Audio:LM4950TS"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM4950TS"
+				(at 5.08 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Texas-Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?263*TabPin5*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM4950TS_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VINA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 7.62 270)
+					(length 5.08)
+					(name "~{SHDN}"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 5.08)
+					(name "BYP"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM4950TS_2_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VINB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM4950TS_3_1"
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "rfboard_pcad:CAPE_1__ALCAP_D63_1__ALCAP_D63"
 			(pin_names
 				(offset 1.016)
@@ -37,7 +327,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:ALCAP_D63"
+			(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -165,7 +455,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC1210_POL"
+			(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -293,7 +583,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:ALCAP_D10"
+			(property "Footprint" "Capacitor_SMD:CP_Elec_10x12.5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1146,302 +1436,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "rfboard_pcad:PORT10_1__LM4950TSX_1__LM4950TSX__TO263-9"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "rfboard_pcad:TO263-9"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PORT10_1__LM4950TSX_1__LM4950TSX__TO263-9_0_1"
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 22.86 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -25.4) (xy 7.62 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 2.54) (xy 22.86 -25.4)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -25.4) (xy 7.62 -25.4)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "PORT10_1__LM4950TSX_1__LM4950TSX__TO263-9_1_1"
-				(pin passive line
-					(at 0 0 0)
-					(length 7.62)
-					(name "VIN_A"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "~SHDN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "VOUT_A"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -12.7 0)
-					(length 7.62)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -15.24 0)
-					(length 7.62)
-					(name "VOUT_B"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -17.78 0)
-					(length 7.62)
-					(name "BYPASS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -20.32 0)
-					(length 7.62)
-					(name "VIN_B"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "10"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2733,6 +2727,12 @@
 		(uuid "0ae1ba05-ba7f-47e6-936e-82ee3798976a")
 	)
 	(junction
+		(at 326.39 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0dc2576f-19c2-48d4-8286-6d068f7502e1")
+	)
+	(junction
 		(at 373.38 143.51)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -2755,6 +2755,12 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "1a1dc85a-64a2-4b64-bea3-6f290a6987ee")
+	)
+	(junction
+		(at 163.83 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23d882f1-395a-4220-9e5d-38c1d6ed99a8")
 	)
 	(junction
 		(at 264.16 128.27)
@@ -2791,12 +2797,6 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "323c295b-fb58-4913-96e6-c0dd2597b76f")
-	)
-	(junction
-		(at 163.83 34.29)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "4168fa7c-407a-4bd0-b454-61f0c1806ce7")
 	)
 	(junction
 		(at 281.94 128.27)
@@ -2887,6 +2887,12 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "629161c8-6e92-4a3f-833b-75bc0ce2d4c8")
+	)
+	(junction
+		(at 247.65 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64c1130a-0eaf-4536-9529-70becb36a61e")
 	)
 	(junction
 		(at 106.68 121.92)
@@ -2985,6 +2991,12 @@
 		(uuid "9081085b-409d-4fab-946b-ab2affbd35d9")
 	)
 	(junction
+		(at 351.79 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "942ecf90-44b0-4930-bcca-bdfc89aa9e75")
+	)
+	(junction
 		(at 337.82 63.5)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -3007,6 +3019,12 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "ba2c5793-e98c-4b35-b18a-40e63350b730")
+	)
+	(junction
+		(at 245.11 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd03a990-e506-458a-97be-8ca2ceeb04ff")
 	)
 	(junction
 		(at 285.75 52.07)
@@ -3043,12 +3061,6 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "ce053ec2-873e-4fb1-b952-729bdb7105c5")
-	)
-	(junction
-		(at 245.11 85.09)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "cf1d9d33-c298-49a8-ae15-eceac7006816")
 	)
 	(junction
 		(at 382.27 143.51)
@@ -3130,7 +3142,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 44.45) (xy 265.43 44.45)
+			(xy 260.35 44.45) (xy 265.43 44.45)
 		)
 		(stroke
 			(width 0.254)
@@ -3170,7 +3182,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 36.83) (xy 358.14 36.83)
+			(xy 260.35 36.83) (xy 358.14 36.83)
 		)
 		(stroke
 			(width 0.254)
@@ -3237,16 +3249,6 @@
 			(type default)
 		)
 		(uuid "0a0e1d48-0cd3-4c4b-8389-49a5544b1213")
-	)
-	(wire
-		(pts
-			(xy 281.94 95.25) (xy 276.86 95.25)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "0a850957-e083-4dc0-8065-68d415ee499d")
 	)
 	(wire
 		(pts
@@ -3390,7 +3392,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 77.47) (xy 231.14 77.47)
+			(xy 237.49 77.47) (xy 231.14 77.47)
 		)
 		(stroke
 			(width 0.254)
@@ -3417,6 +3419,16 @@
 			(type default)
 		)
 		(uuid "1695a1ba-33d5-43fe-9a94-ce446a1be1e2")
+	)
+	(wire
+		(pts
+			(xy 325.12 30.48) (xy 322.58 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17938be7-e85f-4b4e-a775-e56191fa0f63")
 	)
 	(wire
 		(pts
@@ -3460,13 +3472,23 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 34.29) (xy 163.83 34.29)
+			(xy 163.83 21.59) (xy 163.83 34.29)
 		)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
 		(uuid "1ab21262-e846-42dc-8318-c0d8f5b76b5b")
+	)
+	(wire
+		(pts
+			(xy 311.15 40.64) (xy 326.39 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1af6f3b1-c66f-4d40-9c1b-0860ace4a5fb")
 	)
 	(wire
 		(pts
@@ -3540,6 +3562,16 @@
 	)
 	(wire
 		(pts
+			(xy 314.96 22.86) (xy 311.15 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff04aa0-66f3-4c70-95bf-9bfd5d7f42f5")
+	)
+	(wire
+		(pts
 			(xy 114.3 63.5) (xy 140.97 63.5)
 		)
 		(stroke
@@ -3577,16 +3609,6 @@
 			(type default)
 		)
 		(uuid "22477aec-6a66-43a3-95cc-b8dc0ba77c51")
-	)
-	(wire
-		(pts
-			(xy 359.41 93.98) (xy 340.36 93.98)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "228250ca-acdd-49d7-8f46-a9be0607ca13")
 	)
 	(wire
 		(pts
@@ -3637,6 +3659,16 @@
 			(type default)
 		)
 		(uuid "274347ea-74a1-42fd-82f1-fc7bdb119d6b")
+	)
+	(wire
+		(pts
+			(xy 326.39 40.64) (xy 326.39 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c126ff-a594-4df8-b94c-6a3b5f824ccd")
 	)
 	(wire
 		(pts
@@ -3800,6 +3832,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 26.67) (xy 205.74 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36386d3a-e111-4f5f-b8fe-1e9e846b679c")
+	)
+	(wire
+		(pts
 			(xy 127 233.68) (xy 158.75 233.68)
 		)
 		(stroke
@@ -3827,6 +3869,16 @@
 			(type default)
 		)
 		(uuid "3961a6f3-f17e-42c5-9303-ecb8c6991803")
+	)
+	(wire
+		(pts
+			(xy 300.99 105.41) (xy 294.64 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c3da67-2e99-4f2b-af03-197452558d11")
 	)
 	(wire
 		(pts
@@ -4070,6 +4122,26 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 80.01) (xy 214.63 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49877253-15c4-4cfd-b88c-faa9015ad2b3")
+	)
+	(wire
+		(pts
+			(xy 219.71 34.29) (xy 217.17 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a233767-5d16-4d56-8d47-7d07a281a33f")
+	)
+	(wire
+		(pts
 			(xy 50.8 176.53) (xy 48.26 176.53)
 		)
 		(stroke
@@ -4097,6 +4169,16 @@
 			(type default)
 		)
 		(uuid "4bb0a157-9d78-4d6c-b761-1e0ddb31895a")
+	)
+	(wire
+		(pts
+			(xy 231.14 90.17) (xy 237.49 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c7f6f64-0bc5-4fa1-acb4-34571f990e58")
 	)
 	(wire
 		(pts
@@ -4180,16 +4262,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 95.25) (xy 250.19 95.25)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "54619c3e-4204-4131-86b4-ba6fb6fe1398")
-	)
-	(wire
-		(pts
 			(xy 373.38 80.01) (xy 378.46 80.01)
 		)
 		(stroke
@@ -4197,6 +4269,16 @@
 			(type default)
 		)
 		(uuid "54d5a086-af77-47b9-b6c2-e26d853adc80")
+	)
+	(wire
+		(pts
+			(xy 351.79 63.5) (xy 378.46 63.5)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "557343f8-e745-472e-8126-acaf7d870051")
 	)
 	(wire
 		(pts
@@ -4260,6 +4342,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 13.97) (xy 322.58 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59a4db9e-3f5a-49ed-a0ed-fc24d9063ebb")
+	)
+	(wire
+		(pts
 			(xy 337.82 110.49) (xy 337.82 116.84)
 		)
 		(stroke
@@ -4287,6 +4379,16 @@
 			(type default)
 		)
 		(uuid "5c9b30b9-c95d-4d26-bf13-f3bdcb90dd73")
+	)
+	(wire
+		(pts
+			(xy 316.23 105.41) (xy 335.28 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d03d7c9-a2e0-4a09-b70e-63af74e275f0")
 	)
 	(wire
 		(pts
@@ -4440,6 +4542,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 88.9) (xy 323.85 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b3a16b7-c15a-44a7-88ac-9f999755f599")
+	)
+	(wire
+		(pts
 			(xy 196.85 113.03) (xy 200.66 113.03)
 		)
 		(stroke
@@ -4530,6 +4642,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 26.67) (xy 247.65 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733b5a1e-7885-4840-892c-0daf779417b4")
+	)
+	(wire
+		(pts
 			(xy 347.98 68.58) (xy 347.98 74.93)
 		)
 		(stroke
@@ -4547,6 +4669,16 @@
 			(type default)
 		)
 		(uuid "7391a38c-4b8a-4388-846a-facebe180853")
+	)
+	(wire
+		(pts
+			(xy 337.82 30.48) (xy 332.74 30.48)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "74458781-e4ad-478f-ba68-25bc04e45709")
 	)
 	(wire
 		(pts
@@ -4640,6 +4772,16 @@
 	)
 	(wire
 		(pts
+			(xy 351.79 22.86) (xy 351.79 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a863fbd-f825-402c-b8c9-ee4b8763c82b")
+	)
+	(wire
+		(pts
 			(xy 344.17 86.36) (xy 375.92 86.36)
 		)
 		(stroke
@@ -4710,6 +4852,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 26.67) (xy 247.65 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fc7a6b9-51df-49f9-9d8e-142f9337ac03")
+	)
+	(wire
+		(pts
 			(xy 337.82 81.28) (xy 337.82 100.33)
 		)
 		(stroke
@@ -4767,16 +4919,6 @@
 			(type default)
 		)
 		(uuid "83c2a778-d0c8-4cf8-85db-813903eb4e5b")
-	)
-	(wire
-		(pts
-			(xy 250.19 95.25) (xy 250.19 87.63)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "841ee52b-a777-423f-914a-afd6044b9721")
 	)
 	(wire
 		(pts
@@ -4930,7 +5072,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 88.9) (xy 325.12 88.9)
+			(xy 294.64 88.9) (xy 325.12 88.9)
 		)
 		(stroke
 			(width 0.254)
@@ -5040,6 +5182,16 @@
 	)
 	(wire
 		(pts
+			(xy 311.15 22.86) (xy 311.15 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9677b941-8463-4232-b79c-90b68f0910e1")
+	)
+	(wire
+		(pts
 			(xy 378.46 63.5) (xy 382.27 63.5)
 		)
 		(stroke
@@ -5120,6 +5272,16 @@
 	)
 	(wire
 		(pts
+			(xy 335.28 105.41) (xy 335.28 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a073b26c-ff12-4a34-8034-e6b16b2a5846")
+	)
+	(wire
+		(pts
 			(xy 64.77 210.82) (xy 146.05 210.82)
 		)
 		(stroke
@@ -5140,7 +5302,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 63.5) (xy 378.46 63.5)
+			(xy 337.82 63.5) (xy 351.79 63.5)
 		)
 		(stroke
 			(width 0.254)
@@ -5150,7 +5312,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 80.01) (xy 231.14 80.01)
+			(xy 237.49 80.01) (xy 231.14 80.01)
 		)
 		(stroke
 			(width 0.254)
@@ -5167,6 +5329,16 @@
 			(type default)
 		)
 		(uuid "a336417e-52c2-476e-948a-32811e3f5515")
+	)
+	(wire
+		(pts
+			(xy 231.14 85.09) (xy 245.11 85.09)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "a4a6fe3e-4a3e-42be-928d-af1732e09e0e")
 	)
 	(wire
 		(pts
@@ -5367,16 +5539,6 @@
 			(type default)
 		)
 		(uuid "b7c625cc-60fd-4dac-9fa9-de7dce0e4db9")
-	)
-	(wire
-		(pts
-			(xy 340.36 93.98) (xy 340.36 86.36)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "b862b39e-f033-40a3-a3a1-65fc199d8378")
 	)
 	(wire
 		(pts
@@ -5690,6 +5852,16 @@
 	)
 	(wire
 		(pts
+			(xy 294.64 105.41) (xy 294.64 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceeaa564-a3c0-4ed3-aeb2-7ba02cdaccf3")
+	)
+	(wire
+		(pts
 			(xy 354.33 110.49) (xy 350.52 110.49)
 		)
 		(stroke
@@ -5730,13 +5902,23 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 90.17) (xy 233.68 90.17)
+			(xy 214.63 90.17) (xy 233.68 90.17)
 		)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
 		(uuid "d4386622-4dd7-459f-aca0-85244651ce7d")
+	)
+	(wire
+		(pts
+			(xy 330.2 22.86) (xy 351.79 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d502f181-d763-4699-82c7-fcd4ad62427a")
 	)
 	(wire
 		(pts
@@ -5790,16 +5972,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 87.63) (xy 231.14 87.63)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "d8708e7f-8129-4dac-a3f8-39e551893bce")
-	)
-	(wire
-		(pts
 			(xy 341.63 78.74) (xy 322.58 78.74)
 		)
 		(stroke
@@ -5837,6 +6009,16 @@
 			(type default)
 		)
 		(uuid "da8bacc5-3baa-4f51-8e9e-22df3cee312e")
+	)
+	(wire
+		(pts
+			(xy 232.41 34.29) (xy 227.33 34.29)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "dc118d24-7036-4722-aa8d-31659eb9777d")
 	)
 	(wire
 		(pts
@@ -6010,6 +6192,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 80.01) (xy 231.14 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f086f983-7070-4bd9-8733-1a0ddde85e25")
+	)
+	(wire
+		(pts
 			(xy 341.63 76.2) (xy 322.58 76.2)
 		)
 		(stroke
@@ -6130,6 +6322,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 17.78) (xy 217.17 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8307105-0f8d-4a19-a51c-c49973274175")
+	)
+	(wire
+		(pts
 			(xy 254 87.63) (xy 254 85.09)
 		)
 		(stroke
@@ -6170,23 +6372,13 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 86.36) (xy 322.58 86.36)
+			(xy 205.74 71.12) (xy 236.22 69.85)
 		)
 		(stroke
-			(width 0.254)
+			(width 0)
 			(type default)
 		)
-		(uuid "ff0b6bfa-88d1-4536-865e-1f6ec2b556b4")
-	)
-	(wire
-		(pts
-			(xy 245.11 85.09) (xy 231.14 85.09)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "ffa35c43-c601-467f-b6d4-3302a455ccbc")
+		(uuid "fe58506a-efff-443d-89fa-bc6b3fabcaaa")
 	)
 	(global_label "DVDD1_5V0_SPK"
 		(shape bidirectional)
@@ -6344,7 +6536,7 @@
 	)
 	(global_label "LSPROUT"
 		(shape bidirectional)
-		(at 256.54 44.45 180)
+		(at 260.35 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6353,7 +6545,7 @@
 		)
 		(uuid "0f2e755d-af37-4885-af6b-bdfc1d083d4c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 44.45 0)
+			(at 260.35 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6442,6 +6634,28 @@
 		(uuid "16c9f386-70db-4c94-a5d7-7a4d3c2365a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 31.75 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RFGND"
+		(shape bidirectional)
+		(at 232.41 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1817f480-2506-47c2-a937-b255f85492a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 232.41 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6608,6 +6822,28 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
+		(at 203.2 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "296bfd51-1324-43a7-8a7d-0950c71eb8d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.2 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RFGND"
+		(shape bidirectional)
 		(at 288.29 213.36 270)
 		(effects
 			(font
@@ -6706,6 +6942,28 @@
 		(uuid "2edbeec8-13fb-44c6-b577-a62bcb5a4ee7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 78.74 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SPKAMP_EN"
+		(shape bidirectional)
+		(at 217.17 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "307dfe12-a8cf-4d87-aae8-6fadf7e16b23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 217.17 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6828,7 +7086,7 @@
 	)
 	(global_label "RSPROUT"
 		(shape bidirectional)
-		(at 256.54 36.83 180)
+		(at 260.35 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6837,7 +7095,7 @@
 		)
 		(uuid "49363839-218a-4862-bc68-9dbc0a0d14a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 36.83 0)
+			(at 260.35 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7048,7 +7306,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 251.46 80.01 0)
+		(at 237.49 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7057,7 +7315,7 @@
 		)
 		(uuid "66075b27-415d-4a64-8235-37a604f2abfe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.46 80.01 0)
+			(at 237.49 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7080,28 +7338,6 @@
 		(uuid "685a3967-35f1-4521-bcc6-cda4c260c5d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 33.02 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "RFGND"
-		(shape bidirectional)
-		(at 281.94 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6cde853b-3f64-4f27-8a3c-e635132d74eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 281.94 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +7438,7 @@
 	)
 	(global_label "LSPVCC_L"
 		(shape bidirectional)
-		(at 247.65 118.11 270)
+		(at 247.65 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7211,7 +7447,29 @@
 		)
 		(uuid "8495b1cf-4fa7-4b9a-bc3a-03b842ff9542")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.65 118.11 0)
+			(at 247.65 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LSPVCC_L"
+		(shape bidirectional)
+		(at 203.2 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "88c16504-42bb-4b39-a1bb-9931d27743ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.2 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,6 +7602,28 @@
 		(uuid "9c65e6bb-7484-4eb4-a1df-f89c0008962a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 140.97 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LSPVCC_R"
+		(shape bidirectional)
+		(at 393.7 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d5c4468-6004-40b6-955c-614137e60297")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 393.7 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7574,6 +7854,28 @@
 			)
 		)
 	)
+	(global_label "RFGND"
+		(shape bidirectional)
+		(at 337.82 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b33461d3-44ff-4ad4-8e20-4cb42c3b3004")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 337.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "OUTL_N"
 		(shape bidirectional)
 		(at 368.3 201.93 0)
@@ -7620,16 +7922,16 @@
 	)
 	(global_label "DVDDA_3V3"
 		(shape bidirectional)
-		(at 176.53 34.29 0)
+		(at 163.83 21.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "bdd24756-023b-45ad-8b8f-f502c5825628")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 34.29 0)
+			(at 163.83 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7926,6 +8228,28 @@
 			)
 		)
 	)
+	(global_label "SPKAMP_EN"
+		(shape bidirectional)
+		(at 322.58 13.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7010563-4496-4b78-8ce9-efdb3a8af38d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 322.58 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "LHPOUT_AC"
 		(shape bidirectional)
 		(at 200.66 113.03 0)
@@ -8016,7 +8340,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 251.46 77.47 0)
+		(at 237.49 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8025,7 +8349,7 @@
 		)
 		(uuid "ef50a275-a40a-4a45-a8d1-f3d9877a8f27")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.46 77.47 0)
+			(at 237.49 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8054,6 +8378,132 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RFGND"
+		(shape bidirectional)
+		(at 393.7 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdaf4534-1657-4865-b9a5-4f8712acd56f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 393.7 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:LM4950TS")
+		(at 205.74 41.91 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0339964f-e70c-48fe-8044-8ae4d57024a4")
+		(property "Reference" "DA28"
+			(at 204.47 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM4950TS"
+			(at 204.47 43.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+			(at 205.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29dcd472-8f6c-48e3-97b2-a94a6ab8881b")
+		)
+		(pin "8"
+			(uuid "12da5287-4767-448c-a811-454e260c97d2")
+		)
+		(pin "5"
+			(uuid "70382516-9f9c-4553-a7cb-f2461a66ded2")
+		)
+		(pin "4"
+			(uuid "e47809e0-2224-4b04-ad21-d9f1cd898160")
+		)
+		(pin "3"
+			(uuid "ce271369-7995-4ecb-a819-bb7900587ba1")
+		)
+		(pin "6"
+			(uuid "9ea82329-876e-43de-a412-b8b4ab771c9f")
+		)
+		(pin "7"
+			(uuid "07ead2d5-4847-4ca5-8583-8da94dd7b541")
+		)
+		(pin "9"
+			(uuid "085e4dcd-0cd9-47a5-b43d-b62bc294a1bc")
+		)
+		(pin "2"
+			(uuid "4e245b68-0c28-4c90-af50-d99fbc825041")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "DA28")
+					(unit 3)
 				)
 			)
 		)
@@ -8417,7 +8867,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:ALCAP_D63"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
 			(at 124.46 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8921,7 +9371,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC1210_POL"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 			(at 185.42 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9684,85 +10134,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:CAP_2__CAP_0805_1__CAP_0805__CC0805")
-		(at 276.86 95.25 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "53c1dece-7fbd-4859-9bbf-16fdb945dcf9")
-		(property "Reference" "C225"
-			(at 276.86 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2 uF"
-			(at 276.86 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 276.86 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.86 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 276.86 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d5c273a8-cd94-456c-897f-522deeadfed1")
-		)
-		(pin "1"
-			(uuid "3c9b4a26-2a2d-4562-9feb-707bffa45ecb")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
-					(reference "C225")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:RES_1__RES_0805_1__RES_0805__CC0805")
 		(at 101.6 82.55 0)
 		(mirror x)
@@ -9918,6 +10289,108 @@
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
 					(reference "R85")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:LM4950TS")
+		(at 220.98 80.01 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66f92e0e-4861-4787-8122-7958a4a29933")
+		(property "Reference" "DA28"
+			(at 220.98 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM4950TS"
+			(at 220.98 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+			(at 220.98 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+			(at 220.98 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+			(at 220.98 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cbccba70-fdf0-4b03-8ebc-b5919a7c4b60")
+		)
+		(pin "8"
+			(uuid "8b02d572-be76-41d9-b597-da4a11e6859f")
+		)
+		(pin "3"
+			(uuid "1623355d-0ce9-44ed-8d73-321ea6734d26")
+		)
+		(pin "9"
+			(uuid "fe0a6f60-346b-49f5-b59d-9af54258d1f9")
+		)
+		(pin "4"
+			(uuid "5fd1e0c0-1b9f-4283-ac0c-e04bfc0d3b4e")
+		)
+		(pin "5"
+			(uuid "c7aab9eb-3164-4ac1-bb29-4eb46493b0e2")
+		)
+		(pin "7"
+			(uuid "3dd58fd5-28bf-43b4-9e8e-9dbe9bb0efe5")
+		)
+		(pin "6"
+			(uuid "e645a57b-d3a6-49e6-a7c0-af630f7237cc")
+		)
+		(pin "1"
+			(uuid "72f1f891-e896-4b14-9841-fdc3158a8e43")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "DA28")
+					(unit 2)
 				)
 			)
 		)
@@ -10698,121 +11171,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:PORT10_1__LM4950TSX_1__LM4950TSX__TO263-9")
-		(at 322.58 68.58 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "762d61f9-583d-4a66-bb45-453bed734496")
-		(property "Reference" "DA30"
-			(at 307.34 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM4950TS"
-			(at 300.99 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rfboard_pcad:TO263-9"
-			(at 322.58 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 322.58 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 322.58 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "LM4950TS"
-			(at 322.58 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "07bb93b9-648a-4dae-a688-9133c6a030ba")
-		)
-		(pin "2"
-			(uuid "e0dcfdd9-ae85-4af9-8604-04c65e8f8ee6")
-		)
-		(pin "5"
-			(uuid "e5eff612-bc64-49ac-af35-33d2f147087d")
-		)
-		(pin "6"
-			(uuid "d1700eea-4234-4d9c-bfed-33fe94a3b982")
-		)
-		(pin "1"
-			(uuid "27778f46-2fc9-4b41-a5ca-fbc242bd3f67")
-		)
-		(pin "3"
-			(uuid "bb61ace5-9102-490d-b796-5b3b66cf25a2")
-		)
-		(pin "4"
-			(uuid "892efcbc-010a-4d8e-b6cd-a71b923b3ae0")
-		)
-		(pin "8"
-			(uuid "ddfb5a43-52c5-498c-b741-29c213949a7c")
-		)
-		(pin "9"
-			(uuid "5df41c95-623e-4afa-a355-9f130a2e52a7")
-		)
-		(pin "10"
-			(uuid "77798b84-098d-4fc5-97ad-a1e6219ceb82")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
-					(reference "DA30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:RES_2__RES_0805_1__RES_0805__CC0805")
 		(at 373.38 140.97 90)
 		(unit 1)
@@ -11055,6 +11413,187 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
 					(reference "R82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "rfboard_pcad:CAP_2__CAP_0805_1__CAP_0805__CC0805")
+		(at 227.33 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f111e00-b4a6-4d9b-b945-8070af38a2f6")
+		(property "Reference" "C225"
+			(at 227.33 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2 uF"
+			(at 227.33 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 227.33 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d2e53e48-2068-40af-9d6a-840dd6f859b8")
+		)
+		(pin "1"
+			(uuid "59d1de1a-4d9d-487e-b0e1-6f288e11e3c3")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "C225")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:LM4950TS")
+		(at 322.58 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9206c9e9-115a-4d84-9a33-547f7c88dd91")
+		(property "Reference" "DA30"
+			(at 334.01 16.4398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM4950TS"
+			(at 334.01 18.9798 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+			(at 322.58 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+			(at 322.58 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+			(at 322.58 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b603faaf-dcc8-437f-b833-526a4642db3f")
+		)
+		(pin "8"
+			(uuid "4ae98f34-0629-4749-bf81-40b44d939c34")
+		)
+		(pin "3"
+			(uuid "a72ebdf7-f059-4db3-a996-f94b8bdd1bbf")
+		)
+		(pin "9"
+			(uuid "fe0a6f60-346b-49f5-b59d-9af54258d1f9")
+		)
+		(pin "4"
+			(uuid "5fd1e0c0-1b9f-4283-ac0c-e04bfc0d3b4e")
+		)
+		(pin "5"
+			(uuid "c7aab9eb-3164-4ac1-bb29-4eb46493b0e2")
+		)
+		(pin "7"
+			(uuid "3dd58fd5-28bf-43b4-9e8e-9dbe9bb0efe5")
+		)
+		(pin "6"
+			(uuid "e645a57b-d3a6-49e6-a7c0-af630f7237cc")
+		)
+		(pin "1"
+			(uuid "f014747c-4595-4ade-b966-1d7a04ac639e")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "DA30")
 					(unit 1)
 				)
 			)
@@ -11458,7 +11997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:ALCAP_D63"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
 			(at 189.23 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11501,6 +12040,108 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
 					(reference "C219")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:LM4950TS")
+		(at 217.17 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ae13579-cb09-40e0-89fe-fc6c30b1ac23")
+		(property "Reference" "DA28"
+			(at 228.6 20.2498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM4950TS"
+			(at 228.6 22.7898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+			(at 217.17 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+			(at 217.17 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+			(at 217.17 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cbccba70-fdf0-4b03-8ebc-b5919a7c4b60")
+		)
+		(pin "8"
+			(uuid "8b02d572-be76-41d9-b597-da4a11e6859f")
+		)
+		(pin "3"
+			(uuid "1623355d-0ce9-44ed-8d73-321ea6734d26")
+		)
+		(pin "9"
+			(uuid "fe0a6f60-346b-49f5-b59d-9af54258d1f9")
+		)
+		(pin "4"
+			(uuid "5fd1e0c0-1b9f-4283-ac0c-e04bfc0d3b4e")
+		)
+		(pin "5"
+			(uuid "c7aab9eb-3164-4ac1-bb29-4eb46493b0e2")
+		)
+		(pin "7"
+			(uuid "3dd58fd5-28bf-43b4-9e8e-9dbe9bb0efe5")
+		)
+		(pin "6"
+			(uuid "e645a57b-d3a6-49e6-a7c0-af630f7237cc")
+		)
+		(pin "1"
+			(uuid "72f1f891-e896-4b14-9841-fdc3158a8e43")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "DA28")
 					(unit 1)
 				)
 			)
@@ -11581,6 +12222,108 @@
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
 					(reference "R93")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Audio:LM4950TS")
+		(at 308.61 105.41 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d2399cd-9595-432b-9dec-4f42e33d6f20")
+		(property "Reference" "DA30"
+			(at 308.61 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM4950TS"
+			(at 308.61 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+			(at 308.61 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+			(at 308.61 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+			(at 308.61 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cbccba70-fdf0-4b03-8ebc-b5919a7c4b61")
+		)
+		(pin "8"
+			(uuid "8b02d572-be76-41d9-b597-da4a11e685a0")
+		)
+		(pin "3"
+			(uuid "1623355d-0ce9-44ed-8d73-321ea6734d27")
+		)
+		(pin "9"
+			(uuid "68595232-3b08-45ff-a36a-081d04e33934")
+		)
+		(pin "4"
+			(uuid "5fd1e0c0-1b9f-4283-ac0c-e04bfc0d3b4f")
+		)
+		(pin "5"
+			(uuid "c7aab9eb-3164-4ac1-bb29-4eb46493b0e3")
+		)
+		(pin "7"
+			(uuid "d93676d9-5f93-4efc-ab03-a743497ebd78")
+		)
+		(pin "6"
+			(uuid "e645a57b-d3a6-49e6-a7c0-af630f7237cd")
+		)
+		(pin "1"
+			(uuid "72f1f891-e896-4b14-9841-fdc3158a8e44")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "DA30")
+					(unit 2)
 				)
 			)
 		)
@@ -12083,6 +12826,85 @@
 	)
 	(symbol
 		(lib_id "rfboard_pcad:CAP_2__CAP_0805_1__CAP_0805__CC0805")
+		(at 332.74 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b429e751-c1cd-43bc-9ec1-d17d9a891d19")
+		(property "Reference" "C231"
+			(at 332.74 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2 uF"
+			(at 332.74 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 332.74 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b2149e12-8bef-4c57-9103-5f0d053082ca")
+		)
+		(pin "1"
+			(uuid "56f268a0-d615-49ef-9ec7-cf2d04f46c24")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "C231")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "rfboard_pcad:CAP_2__CAP_0805_1__CAP_0805__CC0805")
 		(at 350.52 100.33 180)
 		(unit 1)
 		(body_style 1)
@@ -12550,7 +13372,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:ALCAP_D10"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x12.5"
 			(at 342.9 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -12708,7 +13530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:ALCAP_D10"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x12.5"
 			(at 254 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12867,7 +13689,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC1210_POL"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 			(at 163.83 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13006,200 +13828,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:PORT10_1__LM4950TSX_1__LM4950TSX__TO263-9")
-		(at 231.14 69.85 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e8a11745-37ae-456a-aa60-8c52f98196f6")
-		(property "Reference" "DA28"
-			(at 215.9 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM4950TS"
-			(at 209.55 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rfboard_pcad:TO263-9"
-			(at 231.14 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 231.14 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "LM4950TS"
-			(at 231.14 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "436da378-d6e9-4fec-85ed-6796e8994afe")
-		)
-		(pin "6"
-			(uuid "a08a3d3d-f1fe-4eee-a362-895a0850d2f3")
-		)
-		(pin "8"
-			(uuid "832396a1-9ab2-488b-a46a-c6efcace4bab")
-		)
-		(pin "9"
-			(uuid "263ada02-5a3c-43b8-84f9-258c744eeb5c")
-		)
-		(pin "1"
-			(uuid "2e16bdcc-244f-49c0-9688-5cd91f0d91b3")
-		)
-		(pin "2"
-			(uuid "2c1824b3-9bfc-4f55-b1b2-5ff057dfc51b")
-		)
-		(pin "5"
-			(uuid "85a00610-aa34-44db-807d-f0633f63a195")
-		)
-		(pin "7"
-			(uuid "7abbf332-544b-40a0-a617-6a8b6e0d1e24")
-		)
-		(pin "4"
-			(uuid "a656823d-6b65-4bec-b01f-3cc3433ff074")
-		)
-		(pin "10"
-			(uuid "c56e52fd-e2ac-48d7-a2bc-426db428ed08")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
-					(reference "DA28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rfboard_pcad:CAP_2__CAP_0805_1__CAP_0805__CC0805")
-		(at 367.03 93.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ea358423-234c-4adc-b12c-da25e1b3d8a0")
-		(property "Reference" "C231"
-			(at 367.03 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2 uF"
-			(at 367.03 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 367.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 367.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 367.03 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4557f4e5-418d-45eb-a663-47cd4949a520")
-		)
-		(pin "2"
-			(uuid "df8cae0a-7a6a-4edb-a794-15f13c8dff1b")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
-					(reference "C231")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:RES_1__RES_0805_1__RES_0805__CC0805")
 		(at 243.84 201.93 0)
 		(mirror x)
@@ -13310,7 +13938,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:ALCAP_D63"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
 			(at 127 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13359,6 +13987,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Audio:LM4950TS")
+		(at 396.24 38.1 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fce93f82-5679-4dc8-a7bf-3f73148dff72")
+		(property "Reference" "DA30"
+			(at 394.97 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM4950TS"
+			(at 394.97 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+			(at 396.24 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+			(at 396.24 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+			(at 396.24 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29dcd472-8f6c-48e3-97b2-a94a6ab8881b")
+		)
+		(pin "8"
+			(uuid "12da5287-4767-448c-a811-454e260c97d2")
+		)
+		(pin "5"
+			(uuid "6239334e-7616-45e2-9ab7-36c5ae9f26a5")
+		)
+		(pin "4"
+			(uuid "86be2fcb-0f48-4454-b01d-b1d9719f749e")
+		)
+		(pin "3"
+			(uuid "ce271369-7995-4ecb-a819-bb7900587ba1")
+		)
+		(pin "6"
+			(uuid "93b41297-f408-4333-9460-e8e358f9bbca")
+		)
+		(pin "7"
+			(uuid "07ead2d5-4847-4ca5-8583-8da94dd7b541")
+		)
+		(pin "9"
+			(uuid "085e4dcd-0cd9-47a5-b43d-b62bc294a1bc")
+		)
+		(pin "2"
+			(uuid "4e245b68-0c28-4c90-af50-d99fbc825041")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/14de6fb0-2998-4816-a214-a8d6be764670"
+					(reference "DA30")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "rfboard_pcad:CAPE_1__ALCAP_D63_1__ALCAP_D63")
 		(at 175.26 125.73 0)
 		(unit 1)
@@ -13389,7 +14121,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:ALCAP_D63"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
 			(at 175.26 125.73 0)
 			(hide yes)
 			(show_name no)

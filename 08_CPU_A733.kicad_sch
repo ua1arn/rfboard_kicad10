@@ -8,17 +8,32 @@
 		(title "CPU_A733")
 	)
 	(lib_symbols
-		(symbol "rfboard_pcad:BUTTON4_1__LTL-6_1__LTL-6"
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -27,18 +42,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "rfboard_pcad:LTL-6"
-				(at 0 0 0)
+			(property "Footprint" ""
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -49,6 +54,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -59,7 +75,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -70,13 +86,12 @@
 					)
 				)
 			)
-			(symbol "BUTTON4_1__LTL-6_1__LTL-6_0_1"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 25.4 5.08)
-					)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -85,10 +100,21 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 0) (xy 25.4 0)
+						(xy 0 1.27) (xy 0 3.048)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -97,182 +123,48 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 -5.08) (xy 25.4 -5.08)
+						(xy 2.54 1.27) (xy -2.54 1.27)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 -2.54) (xy 11.5276 -3.5311) (xy 11.8167 -4.484) (xy 12.2861 -5.3623) (xy 12.9179 -6.1321)
-						(xy 13.6877 -6.7639) (xy 14.566 -7.2333) (xy 15.5189 -7.5224) (xy 16.51 -7.62) (xy 17.5011 -7.5224)
-						(xy 18.454 -7.2333) (xy 19.3323 -6.7639) (xy 20.1021 -6.1321) (xy 20.7339 -5.3623) (xy 21.2033 -4.484)
-						(xy 21.4924 -3.5311) (xy 21.59 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 -2.54) (xy 11.5276 -3.5311) (xy 11.8167 -4.484) (xy 12.2861 -5.3623) (xy 12.9179 -6.1321)
-						(xy 13.6877 -6.7639) (xy 14.566 -7.2333) (xy 15.5189 -7.5224) (xy 16.51 -7.62) (xy 17.5011 -7.5224)
-						(xy 18.454 -7.2333) (xy 19.3323 -6.7639) (xy 20.1021 -6.1321) (xy 20.7339 -5.3623) (xy 21.2033 -4.484)
-						(xy 21.4924 -3.5311) (xy 21.59 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 11.43 -2.54) (xy 11.5276 -3.5311) (xy 11.8167 -4.484) (xy 12.2861 -5.3623) (xy 12.9179 -6.1321)
-						(xy 13.6877 -6.7639) (xy 14.566 -7.2333) (xy 15.5189 -7.5224) (xy 16.51 -7.62) (xy 17.5011 -7.5224)
-						(xy 18.454 -7.2333) (xy 19.3323 -6.7639) (xy 20.1021 -6.1321) (xy 20.7339 -5.3623) (xy 21.2033 -4.484)
-						(xy 21.4924 -3.5311) (xy 21.59 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 21.59 -2.54) (xy 21.4924 -1.5489) (xy 21.2033 -0.596) (xy 20.7339 0.2823) (xy 20.1021 1.0521)
-						(xy 19.3323 1.6839) (xy 18.454 2.1533) (xy 17.5011 2.4424) (xy 16.51 2.54) (xy 15.5189 2.4424)
-						(xy 14.566 2.1533) (xy 13.6877 1.6839) (xy 12.9179 1.0521) (xy 12.2861 0.2823) (xy 11.8167 -0.596)
-						(xy 11.5276 -1.5489) (xy 11.43 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 25.4 5.08) (xy 25.4 -10.16)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 25.4 -10.16) (xy 7.62 -10.16)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BUTTON4_1__LTL-6_1__LTL-6_1_1"
 				(pin passive line
-					(at 0 0 0)
-					(length 7.62)
-					(name "~"
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 33.02 0 180)
-					(length 7.62)
-					(name "~"
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 33.02 -5.08 180)
-					(length 7.62)
-					(name "~"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "~"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -6202,16 +6094,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 105.41) (xy 364.49 105.41)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "06a56e57-71d8-493b-b50e-a0f83250d915")
-	)
-	(wire
-		(pts
 			(xy 266.7 52.07) (xy 254 52.07)
 		)
 		(stroke
@@ -6219,6 +6101,16 @@
 			(type default)
 		)
 		(uuid "06d2a7ee-1908-43b8-8924-ebed14ce43c0")
+	)
+	(wire
+		(pts
+			(xy 331.47 81.28) (xy 341.63 81.28)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "07f426a2-5bd4-44f4-b50e-19f679e8c9d0")
 	)
 	(wire
 		(pts
@@ -6442,16 +6334,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 77.47) (xy 364.49 77.47)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "26f01f89-4470-4c18-bcf6-fb6e8a504b71")
-	)
-	(wire
-		(pts
 			(xy 372.11 240.03) (xy 372.11 237.49)
 		)
 		(stroke
@@ -6642,6 +6524,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 99.06) (xy 341.63 99.06)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "37feaeeb-20c8-4224-b704-ab9df022af2f")
+	)
+	(wire
+		(pts
 			(xy 106.68 148.59) (xy 121.92 148.59)
 		)
 		(stroke
@@ -6689,16 +6581,6 @@
 			(type default)
 		)
 		(uuid "3b7cc76f-edfb-45aa-b4c1-1e787db7233b")
-	)
-	(wire
-		(pts
-			(xy 331.47 100.33) (xy 322.58 100.33)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "3be23d51-c377-4ef8-96da-ec3a7c6634ad")
 	)
 	(wire
 		(pts
@@ -6752,13 +6634,13 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 100.33) (xy 364.49 100.33)
+			(xy 331.47 109.22) (xy 341.63 109.22)
 		)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
-		(uuid "430ed7d4-c8e9-44ca-8ded-9461d9876100")
+		(uuid "42195a98-7f67-49b2-9535-32fed7d1d20e")
 	)
 	(wire
 		(pts
@@ -6909,16 +6791,6 @@
 			(type default)
 		)
 		(uuid "59bc589a-1f9e-4b7b-969a-7fa025333037")
-	)
-	(wire
-		(pts
-			(xy 331.47 72.39) (xy 322.58 72.39)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "59ff9d11-73ad-480e-92e0-b20d38c652cd")
 	)
 	(wire
 		(pts
@@ -7252,6 +7124,16 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 71.12) (xy 341.63 71.12)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "84a1884e-541a-4dfb-8d33-998e43f2b2eb")
+	)
+	(wire
+		(pts
 			(xy 113.03 34.29) (xy 121.92 34.29)
 		)
 		(stroke
@@ -7299,16 +7181,6 @@
 			(type default)
 		)
 		(uuid "8bcf248f-72be-41e2-9de8-70bf769dc49f")
-	)
-	(wire
-		(pts
-			(xy 322.58 105.41) (xy 331.47 105.41)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "8ce64cac-b37d-469a-ad09-70e709dc24e6")
 	)
 	(wire
 		(pts
@@ -7529,16 +7401,6 @@
 			(type default)
 		)
 		(uuid "a409d3f7-711e-4d1f-977d-96f1a1a3bb76")
-	)
-	(wire
-		(pts
-			(xy 322.58 77.47) (xy 331.47 77.47)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "a5b63142-9f9d-420f-a1a7-d183913aa301")
 	)
 	(wire
 		(pts
@@ -8032,16 +7894,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 72.39) (xy 364.49 72.39)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "e8e26ba9-ba2f-4126-bb15-20782818ecca")
-	)
-	(wire
-		(pts
 			(xy 377.19 213.36) (xy 368.3 213.36)
 		)
 		(stroke
@@ -8344,7 +8196,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 322.58 105.41 180)
+		(at 331.47 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8353,7 +8205,7 @@
 		)
 		(uuid "00d3a3c7-40fa-4b86-9904-15b1e768fe29")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 105.41 0)
+			(at 331.47 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8926,28 +8778,6 @@
 		(uuid "1f086eb7-f92e-4037-84d6-e42cf3866665")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 274.32 257.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "FEL"
-		(shape bidirectional)
-		(at 373.38 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1f4e6aad-fb2a-4d12-b8a6-99f148d7bc94")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 373.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9938,28 +9768,6 @@
 		(uuid "565024ef-a51f-44fd-8952-a21d497cff18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 391.16 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "~AP_RESET"
-		(shape bidirectional)
-		(at 373.38 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "56f450a5-d884-44ae-8c65-9cde305ab308")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 373.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11160,7 +10968,7 @@
 	)
 	(global_label "~AP_RESET"
 		(shape bidirectional)
-		(at 322.58 72.39 180)
+		(at 332.74 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11169,7 +10977,7 @@
 		)
 		(uuid "a902e348-cd70-413f-977c-5ee6e94be033")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 72.39 0)
+			(at 332.74 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11666,7 +11474,7 @@
 	)
 	(global_label "FEL"
 		(shape bidirectional)
-		(at 322.58 100.33 180)
+		(at 331.47 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11675,7 +11483,7 @@
 		)
 		(uuid "d008e05f-bb71-4fe2-869b-fd8bbde013cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 100.33 0)
+			(at 331.47 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11974,29 +11782,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 373.38 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "eda5144a-cec3-46c2-aeaf-dfe17f6627ed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 373.38 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "RFGND"
-		(shape bidirectional)
-		(at 322.58 77.47 180)
+		(at 331.47 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12005,7 +11791,7 @@
 		)
 		(uuid "ee51a9be-db2f-46fd-a9ee-08dcf19bf374")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 77.47 0)
+			(at 331.47 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12160,28 +11946,6 @@
 		(uuid "f72c02fe-e1d1-40b2-8431-781b8084a23f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 273.05 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "RFGND"
-		(shape bidirectional)
-		(at 373.38 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f75cedd8-7078-4522-92d9-2238ec4ce92b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 373.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12803,102 +12567,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:BUTTON4_1__LTL-6_1__LTL-6")
-		(at 331.47 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4287bbd7-b857-4d70-aab2-47bac0d635f5")
-		(property "Reference" "S1"
-			(at 347.98 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "KLS7-TS6604-4.3-180 (IT-1102S)"
-			(at 335.28 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rfboard_pcad:LTL-6"
-			(at 331.47 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 331.47 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 331.47 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "KLS7-TS6604-4.3-180 (IT-1102S)"
-			(at 331.47 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a12d19e1-0345-4a4a-9f77-a382860b2274")
-		)
-		(pin "4"
-			(uuid "f6eced88-471d-42a2-a218-1571172a89b5")
-		)
-		(pin "1"
-			(uuid "62c59813-42ab-4628-b604-6eec5c7aeb83")
-		)
-		(pin "3"
-			(uuid "ca024fec-f323-41ba-ba7c-ce32928e82f4")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/91723778-3d02-40db-8c3e-7c265ef11a10"
-					(reference "S1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:GND_1__GND")
 		(at 83.82 171.45 0)
 		(unit 1)
@@ -12969,6 +12637,88 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/91723778-3d02-40db-8c3e-7c265ef11a10"
 					(reference "GND4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 341.63 104.14 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51d13a00-bbf3-4549-885a-0932ec7eac32")
+		(property "Reference" "SW2"
+			(at 340.36 102.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 340.36 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC9xxJ"
+			(at 346.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 341.63 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e67175d-eefa-4dfe-b552-cf974796906c")
+		)
+		(pin "2"
+			(uuid "d0f00532-008e-4f7b-adca-f3ab0250ff58")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/91723778-3d02-40db-8c3e-7c265ef11a10"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -14087,8 +13837,9 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:BUTTON4_1__LTL-6_1__LTL-6")
-		(at 331.47 100.33 0)
+		(lib_id "Switch:SW_Push")
+		(at 341.63 76.2 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14096,29 +13847,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ba674d36-bfb9-4c8b-b12c-0c2e8aac5a3e")
-		(property "Reference" "S2"
-			(at 347.98 93.98 0)
+		(uuid "c0c92812-fd77-442e-84f9-576f09dc8335")
+		(property "Reference" "SW1"
+			(at 340.36 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "KLS7-TS6604-4.3-180 (IT-1102S)"
-			(at 335.28 114.3 0)
+		(property "Value" "SW_Push"
+			(at 340.36 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:LTL-6"
-			(at 331.47 100.33 0)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC9xxJ"
+			(at 346.71 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14129,7 +13882,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 331.47 100.33 0)
+			(at 346.71 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14139,19 +13892,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 331.47 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "KLS7-TS6604-4.3-180 (IT-1102S)"
-			(at 331.47 105.41 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 341.63 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14162,21 +13904,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c4d27f08-92c2-4c78-b7a3-49bc05064aa5")
+			(uuid "7e17583b-25ff-46d9-834a-1a13dfb0acb3")
 		)
 		(pin "2"
-			(uuid "8a17f57e-ded1-41eb-afa1-f75f8b0c8158")
-		)
-		(pin "4"
-			(uuid "071f9170-0cb8-487e-bfbf-4de4f4e93cea")
-		)
-		(pin "3"
-			(uuid "76730e1c-0c62-44c4-9a7d-3ff55517b0ec")
+			(uuid "287007e5-e7e1-4025-a9fa-ffda85039bd4")
 		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/91723778-3d02-40db-8c3e-7c265ef11a10"
-					(reference "S2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)

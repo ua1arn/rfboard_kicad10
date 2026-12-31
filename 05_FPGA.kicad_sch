@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC1210_POL"
+			(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13887,7 +13887,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC1210_POL"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 			(at 384.81 33.02 0)
 			(hide yes)
 			(show_name no)

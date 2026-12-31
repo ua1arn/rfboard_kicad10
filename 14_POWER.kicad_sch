@@ -477,8 +477,13 @@
 			(embedded_fonts no)
 		)
 		(symbol "rfboard_pcad:BAV99_N_1__BAV99_1__BAV99__SO-G3_X.9"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -747,7 +752,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC1210_POL"
+			(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10782,7 +10787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC1210_POL"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder"
 			(at 228.6 240.03 0)
 			(hide yes)
 			(show_name no)

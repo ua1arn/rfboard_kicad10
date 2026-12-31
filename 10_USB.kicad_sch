@@ -1110,6 +1110,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "rfboard_pcad:CAP_1__CAP_0805_1__CAP_0805__CC0805"
 			(pin_names
 				(offset 1.016)
@@ -5256,16 +5371,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 256.54) (xy 238.76 254)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "b721b34c-769f-461a-a44f-e5a54685963b")
-	)
-	(wire
-		(pts
 			(xy 147.32 246.38) (xy 147.32 251.46)
 		)
 		(stroke
@@ -5413,6 +5518,16 @@
 			(type default)
 		)
 		(uuid "c9087049-d590-471f-8a50-60ab5fbd39f0")
+	)
+	(wire
+		(pts
+			(xy 105.41 247.65) (xy 105.41 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c90f8fdc-8cc4-43d7-ad7a-a4279e8f8cd3")
 	)
 	(wire
 		(pts
@@ -5613,16 +5728,6 @@
 			(type default)
 		)
 		(uuid "de85fd06-569a-4a97-93b9-ebdc33845bac")
-	)
-	(wire
-		(pts
-			(xy 105.41 248.92) (xy 105.41 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ded59019-e7eb-45f9-a76f-b144031a28e8")
 	)
 	(wire
 		(pts
@@ -7933,82 +8038,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 238.76 256.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f43574f-ed55-4a2b-9de4-daf573afccdc")
-		(property "Reference" "GND11"
-			(at 236.22 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_1"
-			(at 238.76 259.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2197c160-e4d3-4f3b-8226-9becec21b5ac")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:DLW21H_1__DLW21H")
 		(at 121.92 83.82 0)
 		(unit 1)
@@ -8353,8 +8382,8 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 222.25 250.19 0)
+		(lib_id "power:GND")
+		(at 95.25 247.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8362,9 +8391,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2a4810a1-9e8e-4897-a57e-25261c880d83")
-		(property "Reference" "GND10"
-			(at 219.71 255.27 0)
+		(fields_autoplaced yes)
+		(uuid "25404f09-36c0-459e-afff-08b1091cefb0")
+		(property "Reference" "#PWR014"
+			(at 95.25 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8373,8 +8404,8 @@
 				)
 			)
 		)
-		(property "Value" "GND_1"
-			(at 222.25 252.73 0)
+		(property "Value" "RFGND"
+			(at 95.25 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8384,7 +8415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 250.19 0)
+			(at 95.25 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8395,7 +8426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 250.19 0)
+			(at 95.25 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,8 +8436,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 222.25 250.19 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 95.25 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8417,12 +8448,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c3031e3-e413-456e-85b3-0e623bad83b2")
+			(uuid "ed5526fe-6b29-4052-9984-d1fdc5936354")
 		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND10")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8538,8 +8569,8 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 105.41 248.92 0)
+		(lib_id "power:GND")
+		(at 222.25 250.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8547,9 +8578,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "351ba0cb-de30-44b3-987b-a3b5a90685e0")
-		(property "Reference" "GND22"
-			(at 100.33 246.38 0)
+		(fields_autoplaced yes)
+		(uuid "40ea475f-bc33-46da-847b-57948c6f4d5f")
+		(property "Reference" "#PWR010"
+			(at 222.25 256.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8558,8 +8591,8 @@
 				)
 			)
 		)
-		(property "Value" "GND_1"
-			(at 107.95 248.92 0)
+		(property "Value" "RFGND"
+			(at 222.25 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8569,7 +8602,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 248.92 0)
+			(at 222.25 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8580,7 +8613,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 248.92 0)
+			(at 222.25 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8590,8 +8623,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 105.41 248.92 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 222.25 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8602,12 +8635,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "01c82e79-3338-4728-b414-59154c18d434")
+			(uuid "f1765569-e935-4915-a676-d9dc45abf206")
 		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND22")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -8891,82 +8924,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 147.32 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "492a4366-68bd-4be5-bccb-850c010e2277")
-		(property "Reference" "GND9"
-			(at 144.78 256.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_1"
-			(at 147.32 254 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "189e582b-9aea-4fc6-bdf5-350e5bd25a94")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:FB_2__FB_0805_1__FB_0805__CC0805")
 		(at 182.88 113.03 180)
 		(unit 1)
@@ -9046,6 +9003,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 125.73 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51e3bf82-0185-4611-a803-a0725a3d59d6")
+		(property "Reference" "#PWR015"
+			(at 125.73 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RFGND"
+			(at 125.73 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 125.73 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71ea9523-8e4d-432c-b608-7ccb291bb050")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "rfboard_pcad:CAP_2__CAP_0805_1__CAP_0805__CC0805")
 		(at 238.76 246.38 270)
 		(unit 1)
@@ -9058,6 +9093,7 @@
 		(uuid "525cdd34-101a-4602-b637-31f95fc21f28")
 		(property "Reference" "C235"
 			(at 236.22 255.27 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9068,6 +9104,7 @@
 		)
 		(property "Value" "0.1 uF"
 			(at 233.68 260.35 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9119,6 +9156,84 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
 					(reference "C235")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 200.66 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5bee8c2c-da2a-46bd-9ca6-6b3e804ffa86")
+		(property "Reference" "#PWR016"
+			(at 133.35 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RFGND"
+			(at 133.35 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "050ec75b-547e-4f80-a536-0ce8d92fd645")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -9227,8 +9342,8 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 252.73 212.09 180)
+		(lib_id "power:GND")
+		(at 105.41 247.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9236,9 +9351,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "649dee0b-fd1a-44a8-bc09-12d6eaed71ac")
-		(property "Reference" "GND12"
-			(at 250.19 217.17 0)
+		(fields_autoplaced yes)
+		(uuid "5e5cd580-06e8-4e0f-860d-930f2ee7784a")
+		(property "Reference" "#PWR012"
+			(at 105.41 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9247,8 +9364,8 @@
 				)
 			)
 		)
-		(property "Value" "GND_1"
-			(at 252.73 214.63 0)
+		(property "Value" "RFGND"
+			(at 105.41 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9258,7 +9375,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 212.09 0)
+			(at 105.41 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9269,7 +9386,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 212.09 0)
+			(at 105.41 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9279,84 +9396,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 252.73 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f1c299d-cdfc-45ad-8d9c-03f809055d7f")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 115.57 247.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65d97750-d100-4fee-bb20-2c0bbefe1611")
-		(property "Reference" "GND6"
-			(at 113.03 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_1"
-			(at 115.57 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.57 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 115.57 247.65 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 105.41 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9367,12 +9408,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "89c6fbdb-cf89-474e-a65f-7e39818a13be")
+			(uuid "f1618d57-150d-4039-bd5d-51ccabfad52b")
 		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND6")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9650,6 +9691,84 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
 					(reference "DA39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 251.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "783245a2-8794-4a18-a4e3-8e93677ca627")
+		(property "Reference" "#PWR09"
+			(at 147.32 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RFGND"
+			(at 147.32 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5522c720-feb5-4014-b429-0b84711471d4")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -10318,6 +10437,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 115.57 247.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3c8d54f-feaf-4ded-b000-3a16cbd8d035")
+		(property "Reference" "#PWR013"
+			(at 115.57 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RFGND"
+			(at 115.57 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4aa13482-1a14-4a31-866a-6dd1bea14c1b")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "rfboard_pcad:YC16_1__YC16__RP_YC16")
 		(at 148.59 120.65 0)
 		(unit 1)
@@ -10426,82 +10623,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 133.35 200.66 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a7def5dc-1ad4-45cd-b7bc-cf4da4d7e047")
-		(property "Reference" "GND8"
-			(at 130.81 205.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_1"
-			(at 133.35 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21ab8935-ea20-445f-8020-fe2393935e68")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:CAP_2__CAP_0805_2__CAP_0805__CC0805")
 		(at 95.25 245.11 90)
 		(unit 1)
@@ -10524,6 +10645,7 @@
 		)
 		(property "Value" "24 pF"
 			(at 93.98 256.54 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10784,82 +10906,6 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
 					(reference "C236")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 125.73 220.98 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b82df562-cd4e-4d3f-8733-83053f0061bb")
-		(property "Reference" "GND7"
-			(at 128.27 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_1"
-			(at 125.73 223.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 125.73 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a2d69b55-8316-4787-871a-c5a45af19cb5")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND7")
 					(unit 1)
 				)
 			)
@@ -11233,6 +11279,84 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
 					(reference "L59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 252.73 212.09 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4dc6c2b-6e89-496d-b1a7-5a87b2f28b76")
+		(property "Reference" "#PWR017"
+			(at 252.73 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RFGND"
+			(at 252.73 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 252.73 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f6fedc1-54f9-4167-ad0d-d99b095e3f94")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -11704,8 +11828,8 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:GND_1__GND")
-		(at 95.25 247.65 0)
+		(lib_id "power:GND")
+		(at 238.76 254 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11713,9 +11837,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f912dfa2-1522-457b-8c7c-511810313655")
-		(property "Reference" "GND5"
-			(at 92.71 252.73 0)
+		(fields_autoplaced yes)
+		(uuid "fc70f53d-6b7e-456d-866e-f6d74c370ac9")
+		(property "Reference" "#PWR011"
+			(at 238.76 260.35 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11724,8 +11850,8 @@
 				)
 			)
 		)
-		(property "Value" "GND_1"
-			(at 95.25 250.19 0)
+		(property "Value" "RFGND"
+			(at 238.76 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11735,7 +11861,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 247.65 0)
+			(at 238.76 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11746,7 +11872,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 247.65 0)
+			(at 238.76 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11756,8 +11882,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 95.25 247.65 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 238.76 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11768,12 +11894,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "8017b7e3-a54a-41d5-8984-a7ceb4c02835")
+			(uuid "735a8486-7569-4b48-a8ad-065df30d63ab")
 		)
 		(instances
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "GND5")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
