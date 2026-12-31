@@ -485,6 +485,348 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:USB_B"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -5.08 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "USB_B"
+				(at -5.08 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB Type B connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector USB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "USB*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_B_0_1"
+				(rectangle
+					(start -5.08 -7.62)
+					(end 5.08 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.064 4.318) (xy -2.286 4.318) (xy -2.286 5.715) (xy -2.667 6.096) (xy -3.683 6.096) (xy -4.064 5.715)
+						(xy -4.064 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.81 5.588)
+					(end -2.54 4.572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.81 2.159)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 2.159) (xy 0.635 2.159)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.635 3.429)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.127 -7.62)
+					(end 0.127 -6.858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.254 1.27)
+					(end -0.508 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 5.08 4.953)
+					(end 4.318 5.207)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 -0.127)
+					(end 4.318 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 -2.667)
+					(end 4.318 -2.413)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_B_1_1"
+				(pin power_out line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "Shield"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Crystal_GND24"
 			(pin_names
 				(offset 1.016)
@@ -1526,7 +1868,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:CC0805"
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2407,260 +2749,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "rfboard_pcad:HEAD5_2__USB-B-PCB-ANGLE_1__USB-B-PCB-ANGLE"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "rfboard_pcad:USB-B-PCB-ANGLE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HEAD5_2__USB-B-PCB-ANGLE_1__USB-B-PCB-ANGLE_0_1"
-				(polyline
-					(pts
-						(xy 7.62 1.27) (xy 17.78 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -11.43) (xy 7.62 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 1.27) (xy 17.78 -11.43)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -1.27) (xy 7.62 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -3.81) (xy 7.62 -3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -6.35) (xy 7.62 -6.35)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -8.89) (xy 7.62 -8.89)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -11.43) (xy 7.62 -11.43)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "HEAD5_2__USB-B-PCB-ANGLE_1__USB-B-PCB-ANGLE_1_1"
-				(pin passive line
-					(at 0 0 0)
-					(length 7.62)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "DM"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "DP"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 0)
-					(length 7.62)
-					(name "CASE"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "rfboard_pcad:RES_2__RES_0805_2__RES_0805__CC0805"
 			(pin_names
 				(offset 1.016)
@@ -3506,7 +3594,7 @@
 	)
 	(text "LOWER"
 		(exclude_from_sim no)
-		(at 43.18 109.22 0)
+		(at 75.438 98.806 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3517,7 +3605,7 @@
 	)
 	(text "UPPER"
 		(exclude_from_sim no)
-		(at 41.91 69.85 0)
+		(at 78.994 77.978 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3683,12 +3771,6 @@
 		(uuid "e0e0b99e-5378-4c1d-b5da-25bd14f993ed")
 	)
 	(junction
-		(at 95.25 236.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7296232-307c-4514-9b0a-02ba6dd1a74d")
-	)
-	(junction
 		(at 175.26 80.01)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -3714,7 +3796,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 44.45) (xy 40.64 44.45)
+			(xy 49.53 82.55) (xy 44.45 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3754,7 +3836,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 54.61) (xy 40.64 54.61)
+			(xy 49.53 92.71) (xy 44.45 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4104,7 +4186,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 30.48) (xy 101.6 30.48)
+			(xy 95.25 30.48) (xy 101.6 30.48)
 		)
 		(stroke
 			(width 0.254)
@@ -4304,7 +4386,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 226.06) (xy 95.25 236.22)
+			(xy 95.25 226.06) (xy 95.25 237.49)
 		)
 		(stroke
 			(width 0.254)
@@ -4544,16 +4626,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 38.1) (xy 73.66 38.1)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "6995135d-5226-4129-8eb1-f0e9f4b95a90")
-	)
-	(wire
-		(pts
 			(xy 191.77 172.72) (xy 196.85 172.72)
 		)
 		(stroke
@@ -4571,6 +4643,16 @@
 			(type default)
 		)
 		(uuid "6b2467cc-8033-4ea6-a98e-ecdfee71074e")
+	)
+	(wire
+		(pts
+			(xy 57.15 41.91) (xy 44.45 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bdd015c-3a90-4367-a7ad-1051365383d6")
 	)
 	(wire
 		(pts
@@ -4594,7 +4676,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 72.39) (xy 27.94 67.31)
+			(xy 31.75 110.49) (xy 31.75 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4741,16 +4823,6 @@
 			(type default)
 		)
 		(uuid "81b5a7f3-e5cd-4a2b-aa35-6c6cb0d385cc")
-	)
-	(wire
-		(pts
-			(xy 95.25 236.22) (xy 95.25 237.49)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "81ccec19-d83b-4d25-b708-fb466a8ef2e4")
 	)
 	(wire
 		(pts
@@ -4934,7 +5006,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 49.53) (xy 40.64 49.53)
+			(xy 49.53 87.63) (xy 44.45 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5021,6 +5093,16 @@
 			(type default)
 		)
 		(uuid "a3995345-971e-4424-abc6-79c9d42a9a34")
+	)
+	(wire
+		(pts
+			(xy 57.15 39.37) (xy 44.45 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5871d32-a040-49a6-bb84-24178f8e4546")
 	)
 	(wire
 		(pts
@@ -5304,7 +5386,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 41.91) (xy 40.64 41.91)
+			(xy 49.53 80.01) (xy 44.45 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5344,7 +5426,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 72.39) (xy 30.48 67.31)
+			(xy 34.29 110.49) (xy 34.29 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5474,7 +5556,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 35.56) (xy 181.61 35.56)
+			(xy 95.25 35.56) (xy 181.61 35.56)
 		)
 		(stroke
 			(width 0.254)
@@ -5584,7 +5666,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 52.07) (xy 40.64 52.07)
+			(xy 49.53 90.17) (xy 44.45 90.17)
 		)
 		(stroke
 			(width 0)
@@ -5694,7 +5776,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 57.15) (xy 40.64 57.15)
+			(xy 49.53 95.25) (xy 44.45 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5794,16 +5876,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 33.02) (xy 99.06 33.02)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "f3de2b04-9877-406f-a137-9198f6dff5f7")
-	)
-	(wire
-		(pts
 			(xy 144.78 52.07) (xy 148.59 52.07)
 		)
 		(stroke
@@ -5844,7 +5916,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 72.39) (xy 33.02 67.31)
+			(xy 36.83 110.49) (xy 36.83 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5894,6 +5966,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 33.02) (xy 99.06 33.02)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "fca7578c-0387-44a9-a217-3371dbd81ac8")
+	)
+	(wire
+		(pts
 			(xy 144.78 87.63) (xy 148.59 87.63)
 		)
 		(stroke
@@ -5922,9 +6004,31 @@
 		)
 		(uuid "ff8b31ed-1323-47bb-958c-0237e6acabe0")
 	)
+	(global_label "USB0_DP_1"
+		(shape bidirectional)
+		(at 57.15 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01696593-0e99-4590-afb1-0154895fab91")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.15 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 27.94 72.39 270)
+		(at 31.75 110.49 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5933,7 +6037,7 @@
 		)
 		(uuid "03620286-5231-4590-96c9-17c5a09423ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 72.39 90)
+			(at 31.75 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6232,7 +6336,7 @@
 	)
 	(global_label "USB2_VBUS"
 		(shape bidirectional)
-		(at 45.72 41.91 0)
+		(at 49.53 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6241,7 +6345,7 @@
 		)
 		(uuid "3a9c9a52-a856-498b-966a-86ebf29a350e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 41.91 0)
+			(at 49.53 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +6424,7 @@
 	)
 	(global_label "USB1_VBUS"
 		(shape bidirectional)
-		(at 45.72 44.45 0)
+		(at 49.53 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6329,7 +6433,7 @@
 		)
 		(uuid "42f51cfe-adf0-4c9d-8339-8e4c0a38e618")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 44.45 0)
+			(at 49.53 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6600,7 @@
 	)
 	(global_label "USB2_DP_1"
 		(shape bidirectional)
-		(at 45.72 49.53 0)
+		(at 49.53 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6505,7 +6609,7 @@
 		)
 		(uuid "604e4291-ffee-48b7-aacc-e753c1aa4361")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 49.53 0)
+			(at 49.53 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6694,7 +6798,7 @@
 	)
 	(global_label "USB1_DP_1"
 		(shape bidirectional)
-		(at 45.72 54.61 0)
+		(at 49.53 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6703,7 +6807,7 @@
 		)
 		(uuid "8515ee6d-0f4b-4c82-8c8f-65e174101467")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 54.61 0)
+			(at 49.53 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6782,7 +6886,7 @@
 	)
 	(global_label "USB0_DM_1"
 		(shape bidirectional)
-		(at 85.09 30.48 180)
+		(at 95.25 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6791,7 +6895,7 @@
 		)
 		(uuid "9ba086b0-a71a-4fe7-ba23-893f2d968544")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.09 30.48 0)
+			(at 95.25 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6908,7 @@
 	)
 	(global_label "USB2_VBUS"
 		(shape bidirectional)
-		(at 30.48 72.39 270)
+		(at 34.29 110.49 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6813,7 +6917,7 @@
 		)
 		(uuid "9cc69081-23c5-4699-9ca9-0018a51b194a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 72.39 90)
+			(at 34.29 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7024,7 +7128,7 @@
 	)
 	(global_label "USB1_DM_1"
 		(shape bidirectional)
-		(at 45.72 57.15 0)
+		(at 49.53 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7033,7 +7137,7 @@
 		)
 		(uuid "be05043b-7ffb-4557-ba43-a523c9272dbd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 57.15 0)
+			(at 49.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7154,28 +7258,6 @@
 			)
 		)
 	)
-	(global_label "RFGND"
-		(shape bidirectional)
-		(at 83.82 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c8d55b58-de31-443f-b66c-2166dc9d8678")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "~HUB1_OVC1"
 		(shape bidirectional)
 		(at 288.29 213.36 180)
@@ -7264,6 +7346,28 @@
 			)
 		)
 	)
+	(global_label "USB0_GND"
+		(shape bidirectional)
+		(at 36.83 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce28294b-e095-4d50-8bf2-73b2349c4fe9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 36.83 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "HUB1_DP4"
 		(shape bidirectional)
 		(at 93.98 177.8 180)
@@ -7342,6 +7446,28 @@
 		(uuid "d4028ba6-8017-469a-b51b-86833cdc57b3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 328.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RFGND"
+		(shape bidirectional)
+		(at 34.29 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dccc815c-a3b9-46f9-8358-595542732cdd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.29 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7442,16 +7568,38 @@
 	)
 	(global_label "USB0_GND"
 		(shape bidirectional)
-		(at 85.09 35.56 0)
+		(at 95.25 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5ad3cad-72fe-46ee-8db0-865081a5d23c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.25 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB0_DM_1"
+		(shape bidirectional)
+		(at 57.15 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "e5ad3cad-72fe-46ee-8db0-865081a5d23c")
+		(uuid "e5d4af0f-59d8-4685-ab4e-9e2b85e54b03")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.09 35.56 0)
+			(at 57.15 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7552,7 +7700,7 @@
 	)
 	(global_label "USB1_GND"
 		(shape bidirectional)
-		(at 33.02 72.39 270)
+		(at 36.83 110.49 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7561,7 +7709,7 @@
 		)
 		(uuid "ed90c3b1-a6e2-4f39-b2a8-a5628ebbd36d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.02 72.39 90)
+			(at 36.83 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7618,7 +7766,7 @@
 	)
 	(global_label "USB0_DP_1"
 		(shape bidirectional)
-		(at 85.09 33.02 180)
+		(at 95.25 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7627,7 +7775,7 @@
 		)
 		(uuid "f94b712a-c23f-491c-9fbf-ea16e7068967")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.09 33.02 0)
+			(at 95.25 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7662,7 +7810,7 @@
 	)
 	(global_label "USB2_DM_1"
 		(shape bidirectional)
-		(at 45.72 52.07 0)
+		(at 49.53 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7671,7 +7819,7 @@
 		)
 		(uuid "fc93d8df-1815-41a2-8a11-6f41bbb52d7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 52.07 0)
+			(at 49.53 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7987,7 +8135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 294.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8849,7 +8997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 182.88 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9812,7 +9960,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 186.69 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -10056,106 +10204,6 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
 					(reference "VD27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rfboard_pcad:HEAD5_2__USB-B-PCB-ANGLE_1__USB-B-PCB-ANGLE")
-		(at 73.66 27.94 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a147e32c-d7a5-49ff-be3c-03d0a7c7c00b")
-		(property "Reference" "XS8"
-			(at 60.96 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB-B-PCB"
-			(at 60.96 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rfboard_pcad:USB-B-PCB-ANGLE"
-			(at 73.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 73.66 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "DS1099-W"
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c64cbbae-0ede-4b31-9854-f69557de4329")
-		)
-		(pin "4"
-			(uuid "fb449e7d-4c9b-4f98-b188-168a808fcb19")
-		)
-		(pin "2"
-			(uuid "4c8b14fe-9180-4ec1-8c62-485072ead576")
-		)
-		(pin "3"
-			(uuid "15ff2b2f-45c0-41f2-8e59-8a3e5e4f76d6")
-		)
-		(pin "5"
-			(uuid "1a694f0e-24aa-4b65-9616-fe399ce14a3a")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
-					(reference "XS8")
 					(unit 1)
 				)
 			)
@@ -10819,7 +10867,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_A_Stacked")
-		(at 30.48 52.07 0)
+		(at 34.29 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10830,7 +10878,7 @@
 		(fields_autoplaced yes)
 		(uuid "bddfbdfa-0cc2-4127-ba7c-6d7f9230c8b9")
 		(property "Reference" "XS7"
-			(at 30.48 34.29 0)
+			(at 34.29 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10840,7 +10888,7 @@
 			)
 		)
 		(property "Value" "USB_A_Stacked"
-			(at 30.48 36.83 0)
+			(at 34.29 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10850,7 +10898,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_A_Wuerth_61400826021_Horizontal_Stacked"
-			(at 34.29 66.04 0)
+			(at 38.1 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,7 +10910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 50.8 0)
+			(at 39.37 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10873,7 +10921,7 @@
 			)
 		)
 		(property "Description" "USB Type A connector, stacked"
-			(at 30.48 52.07 0)
+			(at 34.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10950,7 +10998,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:CC0805"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 177.8 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -11561,6 +11609,95 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
 					(reference "L57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_B")
+		(at 36.83 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edba5d90-852f-41d8-8d17-758b504b74d3")
+		(property "Reference" "XS8"
+			(at 36.83 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_B"
+			(at 36.83 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_B_OST_USB-B1HSxx_Horizontal"
+			(at 40.64 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB Type B connector"
+			(at 36.83 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f41d389e-b546-4023-a2f7-f293643fc523")
+		)
+		(pin "2"
+			(uuid "847463d7-f16f-41dd-8130-674f84c36afb")
+		)
+		(pin "3"
+			(uuid "5838a92f-b500-404c-b205-333b86c42259")
+		)
+		(pin "SH"
+			(uuid "cdfe5b6d-423f-4f1b-831e-121eebfd463e")
+		)
+		(pin "4"
+			(uuid "96a1e737-1395-4428-9e68-ba3bf03e2453")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/cf8654e3-1cd6-4223-b3fd-44d18283ce2b"
+					(reference "XS8")
 					(unit 1)
 				)
 			)

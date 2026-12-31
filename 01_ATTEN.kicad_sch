@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -122,9 +122,9 @@
 			)
 			(symbol "BAS16_N_1__BAS16_1__BAS16__SO-G3_X.9_1_1"
 				(pin passive line
-					(at 7.62 -2.54 180)
+					(at -5.08 -2.54 0)
 					(length 5.08)
-					(name "K"
+					(name "A"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -140,9 +140,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 7.62 -2.54 180)
 					(length 5.08)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -7348,7 +7348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 147.32 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8123,7 +8123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 233.68 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -9729,7 +9729,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:SO-G3/X.9"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 210.82 226.06 0)
 			(hide yes)
 			(show_name no)

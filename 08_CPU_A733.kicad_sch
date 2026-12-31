@@ -925,7 +925,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:DIODE_0805"
+			(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14633,7 +14633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:DIODE_0805"
+		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 369.57 168.91 0)
 			(hide yes)
 			(show_name no)

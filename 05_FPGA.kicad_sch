@@ -813,7 +813,7 @@
 					)
 				)
 			)
-			(property "Footprint" "rfboard_pcad:DIODE_0805"
+			(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12847,7 +12847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:DIODE_0805"
+		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 53.34 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -13137,7 +13137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:DIODE_0805"
+		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 53.34 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13228,7 +13228,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:DIODE_0805"
+		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 53.34 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14751,7 +14751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rfboard_pcad:DIODE_0805"
+		(property "Footprint" "Diode_SMD:D_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 53.34 88.9 0)
 			(hide yes)
 			(show_name no)
