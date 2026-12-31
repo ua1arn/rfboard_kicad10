@@ -8320,7 +8320,7 @@
 		)
 		(uuid "ff802c54-f870-4b52-a1c3-30ee74667a7c")
 	)
-	(global_label "LVDS_V3P"
+	(global_label "LVDS_V3_P"
 		(shape bidirectional)
 		(at 110.49 176.53 180)
 		(effects
@@ -8364,7 +8364,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V1M"
+	(global_label "LVDS_V1_N"
 		(shape bidirectional)
 		(at 110.49 163.83 180)
 		(effects
@@ -8496,7 +8496,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD0-"
+	(global_label "HDMI_TD0_N"
 		(shape bidirectional)
 		(at 106.68 140.97 180)
 		(effects
@@ -9090,7 +9090,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TDCK+"
+	(global_label "HDMI_TDCK_P"
 		(shape bidirectional)
 		(at 106.68 138.43 180)
 		(effects
@@ -9156,7 +9156,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V0M"
+	(global_label "LVDS_V0_N"
 		(shape bidirectional)
 		(at 110.49 158.75 180)
 		(effects
@@ -9486,7 +9486,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V3M"
+	(global_label "LVDS_V3_N"
 		(shape bidirectional)
 		(at 110.49 179.07 180)
 		(effects
@@ -9816,7 +9816,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD2+"
+	(global_label "HDMI_TD2_P"
 		(shape bidirectional)
 		(at 106.68 153.67 180)
 		(effects
@@ -10322,7 +10322,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TDCK-"
+	(global_label "HDMI_TDCK_N"
 		(shape bidirectional)
 		(at 106.68 135.89 180)
 		(effects
@@ -10542,7 +10542,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD0+"
+	(global_label "HDMI_TD0_P"
 		(shape bidirectional)
 		(at 106.68 143.51 180)
 		(effects
@@ -10652,7 +10652,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD1-"
+	(global_label "HDMI_TD1_N"
 		(shape bidirectional)
 		(at 106.68 146.05 180)
 		(effects
@@ -10762,7 +10762,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V2P"
+	(global_label "LVDS_V2_P"
 		(shape bidirectional)
 		(at 110.49 166.37 180)
 		(effects
@@ -10850,7 +10850,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V0P"
+	(global_label "LVDS_V0_P"
 		(shape bidirectional)
 		(at 110.49 156.21 180)
 		(effects
@@ -10938,7 +10938,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V2M"
+	(global_label "LVDS_V2_N"
 		(shape bidirectional)
 		(at 110.49 168.91 180)
 		(effects
@@ -10960,7 +10960,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V1P"
+	(global_label "LVDS_V1_P"
 		(shape bidirectional)
 		(at 110.49 161.29 180)
 		(effects
@@ -11070,7 +11070,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_CKP"
+	(global_label "LVDS_CKP_P"
 		(shape bidirectional)
 		(at 110.49 171.45 180)
 		(effects
@@ -11400,7 +11400,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD2-"
+	(global_label "HDMI_TD2_N"
 		(shape bidirectional)
 		(at 106.68 151.13 180)
 		(effects
@@ -12192,7 +12192,7 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD1+"
+	(global_label "HDMI_TD1_P"
 		(shape bidirectional)
 		(at 106.68 148.59 180)
 		(effects
@@ -12280,7 +12280,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_CKM"
+	(global_label "LVDS_CK_N"
 		(shape bidirectional)
 		(at 110.49 173.99 180)
 		(effects

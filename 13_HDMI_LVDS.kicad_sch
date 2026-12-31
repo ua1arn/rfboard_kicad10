@@ -3325,9 +3325,9 @@
 	)
 	(junction
 		(at 294.64 110.49)
-		(diameter 0.9144)
+		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "af4be19f-c72d-45b2-b9ac-167a9e8e0896")
+		(uuid "a58ad0a1-4524-4cda-a32c-d68421d45266")
 	)
 	(junction
 		(at 262.89 63.5)
@@ -3375,7 +3375,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 95.25) (xy 327.66 95.25)
+			(xy 351.79 95.25) (xy 360.68 95.25)
 		)
 		(stroke
 			(width 0.254)
@@ -3445,7 +3445,7 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 113.03) (xy 300.99 144.78)
+			(xy 334.01 113.03) (xy 334.01 146.05)
 		)
 		(stroke
 			(width 0.254)
@@ -3495,7 +3495,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 72.39) (xy 327.66 72.39)
+			(xy 351.79 72.39) (xy 360.68 72.39)
 		)
 		(stroke
 			(width 0.254)
@@ -3585,7 +3585,17 @@
 	)
 	(wire
 		(pts
-			(xy 300.99 144.78) (xy 275.59 144.78)
+			(xy 308.61 146.05) (xy 275.59 144.78)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "373aed3b-180c-4491-bfa7-7c0cc8731c85")
+	)
+	(wire
+		(pts
+			(xy 334.01 146.05) (xy 308.61 146.05)
 		)
 		(stroke
 			(width 0.254)
@@ -3625,23 +3635,13 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 102.87) (xy 327.66 102.87)
+			(xy 351.79 102.87) (xy 360.68 102.87)
 		)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
 		(uuid "42bc13b6-3d38-4843-ac7e-420777dab418")
-	)
-	(wire
-		(pts
-			(xy 294.64 110.49) (xy 327.66 110.49)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "44f7fb69-4e73-4f24-bf43-d1f8d6f03333")
 	)
 	(wire
 		(pts
@@ -3755,7 +3755,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 67.31) (xy 327.66 67.31)
+			(xy 351.79 67.31) (xy 360.68 67.31)
 		)
 		(stroke
 			(width 0.254)
@@ -3795,7 +3795,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 113.03) (xy 300.99 113.03)
+			(xy 360.68 113.03) (xy 334.01 113.03)
 		)
 		(stroke
 			(width 0.254)
@@ -3885,7 +3885,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 118.11) (xy 327.66 118.11)
+			(xy 355.6 118.11) (xy 360.68 118.11)
 		)
 		(stroke
 			(width 0.254)
@@ -3905,7 +3905,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 105.41) (xy 327.66 105.41)
+			(xy 351.79 105.41) (xy 360.68 105.41)
 		)
 		(stroke
 			(width 0.254)
@@ -3925,7 +3925,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 107.95) (xy 327.66 107.95)
+			(xy 355.6 107.95) (xy 360.68 107.95)
 		)
 		(stroke
 			(width 0.254)
@@ -4025,7 +4025,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 74.93) (xy 327.66 74.93)
+			(xy 351.79 74.93) (xy 360.68 74.93)
 		)
 		(stroke
 			(width 0.254)
@@ -4055,7 +4055,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 92.71) (xy 327.66 92.71)
+			(xy 355.6 92.71) (xy 360.68 92.71)
 		)
 		(stroke
 			(width 0.254)
@@ -4215,7 +4215,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 87.63) (xy 327.66 87.63)
+			(xy 351.79 87.63) (xy 360.68 87.63)
 		)
 		(stroke
 			(width 0.254)
@@ -4305,7 +4305,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 77.47) (xy 327.66 77.47)
+			(xy 356.87 77.47) (xy 360.68 77.47)
 		)
 		(stroke
 			(width 0.254)
@@ -4315,7 +4315,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 115.57) (xy 327.66 115.57)
+			(xy 355.6 115.57) (xy 360.68 115.57)
 		)
 		(stroke
 			(width 0.254)
@@ -4355,7 +4355,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 90.17) (xy 327.66 90.17)
+			(xy 351.79 90.17) (xy 360.68 90.17)
 		)
 		(stroke
 			(width 0.254)
@@ -4425,7 +4425,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 69.85) (xy 327.66 69.85)
+			(xy 356.87 69.85) (xy 360.68 69.85)
 		)
 		(stroke
 			(width 0.254)
@@ -4465,7 +4465,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 97.79) (xy 327.66 97.79)
+			(xy 351.79 97.79) (xy 360.68 97.79)
 		)
 		(stroke
 			(width 0.254)
@@ -4475,7 +4475,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 85.09) (xy 327.66 85.09)
+			(xy 355.6 85.09) (xy 360.68 85.09)
 		)
 		(stroke
 			(width 0.254)
@@ -4515,7 +4515,7 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 80.01) (xy 327.66 80.01)
+			(xy 351.79 80.01) (xy 360.68 80.01)
 		)
 		(stroke
 			(width 0.254)
@@ -4575,7 +4575,17 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 82.55) (xy 327.66 82.55)
+			(xy 294.64 110.49) (xy 360.68 110.49)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "fe79651b-dbf8-42fb-b474-acd12f75b269")
+	)
+	(wire
+		(pts
+			(xy 351.79 82.55) (xy 360.68 82.55)
 		)
 		(stroke
 			(width 0.254)
@@ -4615,7 +4625,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_CKM"
+	(global_label "LVDS_CK_N"
 		(shape bidirectional)
 		(at 77.47 60.96 180)
 		(effects
@@ -4637,9 +4647,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD2-"
+	(global_label "HDMI_TD2-_N"
 		(shape bidirectional)
-		(at 318.77 72.39 180)
+		(at 351.79 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4648,7 +4658,7 @@
 		)
 		(uuid "01368041-37a4-4ece-b401-9d599f51ec89")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 72.39 0)
+			(at 351.79 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4725,9 +4735,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TDCK-"
+	(global_label "HDMI_TDCK_N"
 		(shape bidirectional)
-		(at 318.77 95.25 180)
+		(at 351.79 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4736,7 +4746,7 @@
 		)
 		(uuid "067ffcdb-4d66-492a-ba65-2fdd1c0d4442")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 95.25 0)
+			(at 351.79 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4749,7 +4759,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 322.58 115.57 180)
+		(at 355.6 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4758,7 +4768,7 @@
 		)
 		(uuid "106e1622-de66-49c0-9f21-bc1f15e1486c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 115.57 0)
+			(at 355.6 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4769,7 +4779,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V1P"
+	(global_label "LVDS_V1_P"
 		(shape bidirectional)
 		(at 135.89 53.34 0)
 		(effects
@@ -5033,7 +5043,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V1M"
+	(global_label "LVDS_V1_N"
 		(shape bidirectional)
 		(at 77.47 53.34 180)
 		(effects
@@ -5055,7 +5065,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V0P"
+	(global_label "LVDS_V0_P"
 		(shape bidirectional)
 		(at 135.89 50.8 0)
 		(effects
@@ -5077,7 +5087,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V3P"
+	(global_label "LVDS_V3_P"
 		(shape bidirectional)
 		(at 135.89 63.5 0)
 		(effects
@@ -5123,7 +5133,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 322.58 92.71 180)
+		(at 355.6 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5132,7 +5142,7 @@
 		)
 		(uuid "3727e8b7-1d1b-455a-b0e0-3936bcb7be77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 92.71 0)
+			(at 355.6 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5167,7 +5177,7 @@
 	)
 	(global_label "HDMI_SCL_EXT"
 		(shape bidirectional)
-		(at 318.77 102.87 180)
+		(at 351.79 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5176,7 +5186,7 @@
 		)
 		(uuid "48ed7420-f64b-4e35-98d4-876cadea5e49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 102.87 0)
+			(at 351.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5187,9 +5197,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD0-"
+	(global_label "HDMI_TD0_N"
 		(shape bidirectional)
-		(at 318.77 87.63 180)
+		(at 351.79 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5198,7 +5208,7 @@
 		)
 		(uuid "50a732a0-4cf8-422f-8ec4-ba24874a0d62")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 87.63 0)
+			(at 351.79 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5209,7 +5219,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V0M"
+	(global_label "LVDS_V0_N"
 		(shape bidirectional)
 		(at 77.47 50.8 180)
 		(effects
@@ -5231,9 +5241,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD2+"
+	(global_label "HDMI_TD2_P"
 		(shape bidirectional)
-		(at 318.77 67.31 180)
+		(at 351.79 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5242,7 +5252,7 @@
 		)
 		(uuid "5a3e4ff1-4e0f-4389-ac6b-5f45fffb1f43")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 67.31 0)
+			(at 351.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5275,7 +5285,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V2P"
+	(global_label "LVDS_V2_P"
 		(shape bidirectional)
 		(at 135.89 55.88 0)
 		(effects
@@ -5319,9 +5329,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TDCK+"
+	(global_label "HDMI_TDCK_P"
 		(shape bidirectional)
-		(at 318.77 90.17 180)
+		(at 351.79 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5330,7 +5340,7 @@
 		)
 		(uuid "65e52474-86b5-433b-8cd9-230a3b45af1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 90.17 0)
+			(at 351.79 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,7 +5353,7 @@
 	)
 	(global_label "HDMI_CEC_EXT"
 		(shape bidirectional)
-		(at 318.77 97.79 180)
+		(at 351.79 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5352,7 +5362,7 @@
 		)
 		(uuid "692b9b5d-8ddb-414d-a2e0-d3eda714eb18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 97.79 0)
+			(at 351.79 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5363,9 +5373,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD1-"
+	(global_label "HDMI_TD1_N"
 		(shape bidirectional)
-		(at 318.77 80.01 180)
+		(at 351.79 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5374,7 +5384,7 @@
 		)
 		(uuid "6bfb69e2-c195-418b-9acc-1aa208e58a38")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 80.01 0)
+			(at 351.79 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5387,7 +5397,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 323.85 77.47 180)
+		(at 356.87 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5396,7 +5406,7 @@
 		)
 		(uuid "6e14ea31-dbbb-48c8-8f36-72994920cb84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 323.85 77.47 0)
+			(at 356.87 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5497,7 +5507,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 322.58 107.95 180)
+		(at 355.6 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5506,7 +5516,7 @@
 		)
 		(uuid "874adc7a-d2b6-4e4e-a2c4-837a0e1cbbc0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 107.95 0)
+			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5517,9 +5527,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD1+"
+	(global_label "HDMI_TD1_P"
 		(shape bidirectional)
-		(at 318.77 74.93 180)
+		(at 351.79 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5528,7 +5538,7 @@
 		)
 		(uuid "88e128c8-066a-4478-84c3-d02677a1df33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 74.93 0)
+			(at 351.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5563,7 +5573,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 322.58 85.09 180)
+		(at 355.6 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5572,7 +5582,7 @@
 		)
 		(uuid "8a5a996a-3f26-48b6-8437-15c80a509d40")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 85.09 0)
+			(at 355.6 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5627,9 +5637,9 @@
 			)
 		)
 	)
-	(global_label "HDMI_TD0+"
+	(global_label "HDMI_TD0_P"
 		(shape bidirectional)
-		(at 318.77 82.55 180)
+		(at 351.79 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5638,7 +5648,7 @@
 		)
 		(uuid "95ce32f2-ecfd-42d4-8ee0-3916238f16be")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 82.55 0)
+			(at 351.79 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5781,7 +5791,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V3M"
+	(global_label "LVDS_V3_N"
 		(shape bidirectional)
 		(at 77.47 63.5 180)
 		(effects
@@ -5871,7 +5881,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 323.85 69.85 180)
+		(at 356.87 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5880,7 +5890,7 @@
 		)
 		(uuid "ba7acc8c-fddc-4cf9-a0f7-c5ab92d2253a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 323.85 69.85 0)
+			(at 356.87 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5979,7 +5989,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_CKP"
+	(global_label "LVDS_CK_P"
 		(shape bidirectional)
 		(at 135.89 60.96 0)
 		(effects
@@ -6025,7 +6035,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 322.58 118.11 180)
+		(at 355.6 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6034,7 +6044,7 @@
 		)
 		(uuid "d268d676-034a-49b3-bb50-a2628c1dd5ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.58 118.11 0)
+			(at 355.6 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,7 +6099,7 @@
 			)
 		)
 	)
-	(global_label "LVDS_V2M"
+	(global_label "LVDS_V2_N"
 		(shape bidirectional)
 		(at 77.47 55.88 180)
 		(effects
@@ -6245,7 +6255,7 @@
 	)
 	(global_label "HDMI_SDA_EXT"
 		(shape bidirectional)
-		(at 318.77 105.41 180)
+		(at 351.79 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6254,7 +6264,7 @@
 		)
 		(uuid "fd824c5f-72f7-495e-9631-5260512b3821")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 105.41 0)
+			(at 351.79 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7085,7 +7095,7 @@
 	)
 	(symbol
 		(lib_id "rfboard_pcad:HDMI_SOCKET_1__HDMI_208658_1__HDMI_208658")
-		(at 327.66 67.31 0)
+		(at 360.68 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7095,7 +7105,7 @@
 		(dnp no)
 		(uuid "a578d066-e2df-4f23-ba2e-a5b9872e8421")
 		(property "Reference" "X1"
-			(at 345.44 63.5 0)
+			(at 378.46 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7105,7 +7115,7 @@
 			)
 		)
 		(property "Value" "Molex 208658"
-			(at 345.44 121.92 0)
+			(at 378.46 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7115,7 +7125,7 @@
 			)
 		)
 		(property "Footprint" "rfboard_pcad:HDMI_208658"
-			(at 327.66 67.31 0)
+			(at 360.68 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,7 +7136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.66 67.31 0)
+			(at 360.68 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7137,7 +7147,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 327.66 67.31 0)
+			(at 360.68 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -8,6 +8,159 @@
 		(title "POWER")
 	)
 	(lib_symbols
+		(symbol "Regulator_Linear:LM1117MP-3.3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM1117MP-3.3"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?223*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM1117MP-3.3_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM1117MP-3.3_1_1"
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "rfboard_pcad:BAV99_N_1__BAV99_1__BAV99__SO-G3_X.9"
 			(pin_names
 				(offset 1.016)
@@ -2994,194 +3147,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "rfboard_pcad:REG1117-2.85_N_1__REG1117-3.3_1__REG1117-3.3__DSO-G3_X1.1"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "REG1117-2.85_N_1__REG1117-3.3_1__REG1117-3.3__DSO-G3_X1.1_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 15.24 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -7.62) (xy 0 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -7.62) (xy 15.24 -7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.24 0) (xy 15.24 -7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "REG1117-2.85_N_1__REG1117-3.3_1__REG1117-3.3__DSO-G3_X1.1_1_1"
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -2.54 180)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 5.08)
-					(name "IN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -5.08 180)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "rfboard_pcad:RES_1__RES_0805_1__RES_0805__CC0805"
 			(pin_names
 				(offset 1.016)
@@ -4148,12 +4113,6 @@
 		(uuid "091c66e7-0fe7-4572-af55-90b09d724f99")
 	)
 	(junction
-		(at 180.34 38.1)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "12cae763-ce9f-4665-a9a9-a019b784b867")
-	)
-	(junction
 		(at 313.69 57.15)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -4286,12 +4245,6 @@
 		(uuid "832cdc93-2cab-478b-8624-5273f68d3ecd")
 	)
 	(junction
-		(at 220.98 38.1)
-		(diameter 0.9144)
-		(color 0 0 0 0)
-		(uuid "899ae328-3737-4da5-b327-7393c466d93d")
-	)
-	(junction
 		(at 321.31 30.48)
 		(diameter 0.9144)
 		(color 0 0 0 0)
@@ -4308,6 +4261,12 @@
 		(diameter 0.9144)
 		(color 0 0 0 0)
 		(uuid "92a39c02-f8f2-4b30-8862-91478bf96a13")
+	)
+	(junction
+		(at 180.34 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95273585-b9b0-4a1a-97eb-46151d44231d")
 	)
 	(junction
 		(at 269.24 142.24)
@@ -5187,16 +5146,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 40.64) (xy 220.98 40.64)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "4d542d68-9740-4dc8-a26b-ef8926384811")
-	)
-	(wire
-		(pts
 			(xy 267.97 64.77) (xy 289.56 64.77)
 		)
 		(stroke
@@ -5597,6 +5546,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 52.07) (xy 203.2 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dee7eac-959e-4953-b1e5-afe3d4248d4c")
+	)
+	(wire
+		(pts
 			(xy 374.65 149.86) (xy 367.03 149.86)
 		)
 		(stroke
@@ -5807,7 +5766,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 38.1) (xy 190.5 38.1)
+			(xy 180.34 38.1) (xy 195.58 38.1)
 		)
 		(stroke
 			(width 0.254)
@@ -5847,7 +5806,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 38.1) (xy 220.98 38.1)
+			(xy 210.82 38.1) (xy 229.87 38.1)
 		)
 		(stroke
 			(width 0.254)
@@ -5894,16 +5853,6 @@
 			(type default)
 		)
 		(uuid "a1aba526-61fb-4e27-ab44-4cc3990ee772")
-	)
-	(wire
-		(pts
-			(xy 189.23 40.64) (xy 189.23 45.72)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "a33dfe34-70f9-4c0f-97f8-4ee026c6aa65")
 	)
 	(wire
 		(pts
@@ -5994,16 +5943,6 @@
 			(type default)
 		)
 		(uuid "aaf7e71c-3a42-4065-b6f4-bad58bd67a24")
-	)
-	(wire
-		(pts
-			(xy 220.98 38.1) (xy 215.9 38.1)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "ac7f7dee-d4d7-4596-b9bf-a3f2fa4de9db")
 	)
 	(wire
 		(pts
@@ -6357,16 +6296,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 40.64) (xy 189.23 40.64)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "e2dce834-a9e5-4f9d-be9a-4f85120d894b")
-	)
-	(wire
-		(pts
 			(xy 85.09 91.44) (xy 85.09 88.9)
 		)
 		(stroke
@@ -6584,16 +6513,6 @@
 			(type default)
 		)
 		(uuid "fdc7c0d8-6696-4a6f-8fab-8ee9b198b02f")
-	)
-	(wire
-		(pts
-			(xy 220.98 40.64) (xy 220.98 38.1)
-		)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(uuid "fdd9fb0e-3b97-495d-8e27-0302b45a2260")
 	)
 	(wire
 		(pts
@@ -7003,7 +6922,7 @@
 	)
 	(global_label "RFGND"
 		(shape bidirectional)
-		(at 189.23 45.72 270)
+		(at 203.2 52.07 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7012,7 +6931,7 @@
 		)
 		(uuid "2489bd0a-c835-4783-833a-8a12fb09ee78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 45.72 0)
+			(at 203.2 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10322,102 +10241,6 @@
 		)
 	)
 	(symbol
-		(lib_id "rfboard_pcad:REG1117-2.85_N_1__REG1117-3.3_1__REG1117-3.3__DSO-G3_X1.1")
-		(at 195.58 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "43660eba-33c0-45f9-ae9b-3ab3225d9cf3")
-		(property "Reference" "DA19"
-			(at 203.2 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM1117S-3.3"
-			(at 203.2 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 195.58 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 195.58 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "LM1117S-3.3"
-			(at 195.58 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7f43b4ed-ce28-49fa-955d-bbecb2d10871")
-		)
-		(pin "3"
-			(uuid "f97d9ab8-f279-436c-9585-1b4ce0974180")
-		)
-		(pin "4"
-			(uuid "9f6f9ecd-7695-47fc-8f38-b91f4d3cfc41")
-		)
-		(pin "1"
-			(uuid "7e1c45a1-6f18-4cce-92e5-68f8e93b5005")
-		)
-		(instances
-			(project "rfboard"
-				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/0e5450e1-2f91-4459-8fc8-fe384e4b2b7d"
-					(reference "DA19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "rfboard_pcad:RFGND_1__MTG320_600-VIA_1__MTG320_600-VIA")
 		(at 332.74 177.8 0)
 		(unit 1)
@@ -11075,6 +10898,89 @@
 			(project "rfboard"
 				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/0e5450e1-2f91-4459-8fc8-fe384e4b2b7d"
 					(reference "C274")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:LM1117MP-3.3")
+		(at 203.2 38.1 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dfc2730-dcb9-414a-a496-b45ca2fd40c8")
+		(property "Reference" "DA19"
+			(at 203.2 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM1117MP-3.3"
+			(at 203.2 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+			(at 203.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm1117.pdf"
+			(at 203.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223"
+			(at 203.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "accaff94-ac06-47dd-901b-5a36c5992abf")
+		)
+		(pin "1"
+			(uuid "732531ef-e59b-4bee-9225-a8eaa9ffcccf")
+		)
+		(pin "2"
+			(uuid "1f823938-7c4d-4720-b69f-cbacfd30c4a7")
+		)
+		(instances
+			(project "rfboard"
+				(path "/bcde0589-5c5e-484b-8000-a2eeb236d039/0e5450e1-2f91-4459-8fc8-fe384e4b2b7d"
+					(reference "DA19")
 					(unit 1)
 				)
 			)

@@ -5263,7 +5263,7 @@
 			)
 		)
 	)
-	(global_label "MDI0M"
+	(global_label "MDI0_N"
 		(shape bidirectional)
 		(at 143.51 166.37 180)
 		(effects
@@ -5461,7 +5461,7 @@
 			)
 		)
 	)
-	(global_label "MDI0P"
+	(global_label "MDI0_P"
 		(shape bidirectional)
 		(at 190.5 163.83 0)
 		(effects
@@ -5527,7 +5527,7 @@
 			)
 		)
 	)
-	(global_label "MDI3M"
+	(global_label "MDI3_N"
 		(shape bidirectional)
 		(at 143.51 173.99 180)
 		(effects
@@ -5549,7 +5549,7 @@
 			)
 		)
 	)
-	(global_label "MDI1M"
+	(global_label "MDI1M_N"
 		(shape bidirectional)
 		(at 212.09 96.52 180)
 		(effects
@@ -5659,7 +5659,7 @@
 			)
 		)
 	)
-	(global_label "MDI2M"
+	(global_label "MDI2_N"
 		(shape bidirectional)
 		(at 190.5 168.91 0)
 		(effects
@@ -5681,7 +5681,7 @@
 			)
 		)
 	)
-	(global_label "MDI0P"
+	(global_label "MDI0_P"
 		(shape bidirectional)
 		(at 212.09 86.36 180)
 		(effects
@@ -5747,7 +5747,7 @@
 			)
 		)
 	)
-	(global_label "MDI3P"
+	(global_label "MDI3_P"
 		(shape bidirectional)
 		(at 212.09 106.68 180)
 		(effects
@@ -5901,7 +5901,7 @@
 			)
 		)
 	)
-	(global_label "MDI3M"
+	(global_label "MDI3_N"
 		(shape bidirectional)
 		(at 212.09 109.22 180)
 		(effects
@@ -5989,7 +5989,7 @@
 			)
 		)
 	)
-	(global_label "MDI2P"
+	(global_label "MDI2_P"
 		(shape bidirectional)
 		(at 212.09 99.06 180)
 		(effects
@@ -6099,7 +6099,7 @@
 			)
 		)
 	)
-	(global_label "MDI1P"
+	(global_label "MDI1_P"
 		(shape bidirectional)
 		(at 212.09 93.98 180)
 		(effects
@@ -6209,7 +6209,7 @@
 			)
 		)
 	)
-	(global_label "MDI1P"
+	(global_label "MDI1_P"
 		(shape bidirectional)
 		(at 190.5 166.37 0)
 		(effects
@@ -6231,7 +6231,7 @@
 			)
 		)
 	)
-	(global_label "MDI2P"
+	(global_label "MDI2_P"
 		(shape bidirectional)
 		(at 143.51 168.91 180)
 		(effects
@@ -6363,7 +6363,7 @@
 			)
 		)
 	)
-	(global_label "MDI1M"
+	(global_label "MDI1_N"
 		(shape bidirectional)
 		(at 143.51 171.45 180)
 		(effects
@@ -6429,7 +6429,7 @@
 			)
 		)
 	)
-	(global_label "MDI3P"
+	(global_label "MDI3_P"
 		(shape bidirectional)
 		(at 190.5 171.45 0)
 		(effects
@@ -6539,7 +6539,7 @@
 			)
 		)
 	)
-	(global_label "MDI2M"
+	(global_label "MDI2_N"
 		(shape bidirectional)
 		(at 212.09 101.6 180)
 		(effects
@@ -6605,7 +6605,7 @@
 			)
 		)
 	)
-	(global_label "MDI0M"
+	(global_label "MDI0_N"
 		(shape bidirectional)
 		(at 212.09 88.9 180)
 		(effects
